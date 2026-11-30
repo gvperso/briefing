@@ -1,0 +1,303 @@
+{
+  "date": "2026-11-30",
+  "date_label": "lun. 30/11/2026",
+  "generated_at": "généré à 6h20",
+  "quote": {
+    "text": "Faut reconnaître… c'est du brutal !",
+    "author": "Michel Audiard",
+    "work": "Les Tontons flingueurs (1963)"
+  },
+  "markets": [
+    {
+      "label": "OAT 10 ans",
+      "value": "4,71 %",
+      "change": "−1,7 pb",
+      "dir": "down"
+    },
+    {
+      "label": "Bund 10 ans",
+      "value": "3,27 %",
+      "change": "+1,6 pb",
+      "dir": "up"
+    },
+    {
+      "label": "Écart OAT-Bund",
+      "value": "143 pb",
+      "change": "",
+      "dir": "flat"
+    },
+    {
+      "label": "US 10 ans",
+      "value": "4,95 %",
+      "change": "+1,6 pb",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": "23,81",
+      "change": "−15,8 %",
+      "dir": "down",
+      "note": "dernière cotation (vendredi) ; plus haut 27,52"
+    },
+    {
+      "label": "EUR/USD",
+      "value": "1,0921",
+      "change": "−0,11 %",
+      "dir": "down"
+    }
+  ],
+  "futures": [
+    {
+      "symbol": "NQ",
+      "price": "27 106",
+      "change": "+1,27 %",
+      "dir": "up",
+      "range": "26 768–27 120"
+    },
+    {
+      "symbol": "ES",
+      "price": "7 366",
+      "change": "+0,79 %",
+      "dir": "up",
+      "range": "7 309–7 369"
+    },
+    {
+      "symbol": "YM",
+      "price": "51 002",
+      "change": "+0,36 %",
+      "dir": "up",
+      "range": "50 730–51 034"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "GLE",
+      "name": "Société Générale",
+      "price": "64,37 €",
+      "change": "+2,08 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ORA",
+      "name": "Orange",
+      "price": "15,44 €",
+      "change": "0,00 %",
+      "dir": "flat"
+    },
+    {
+      "ticker": "CS",
+      "name": "AXA",
+      "price": "45,86 €",
+      "change": "+0,31 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "price": "78,56 €",
+      "change": "+0,26 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ETL",
+      "name": "Eutelsat",
+      "price": "1,59 €",
+      "change": "+3,25 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "SEL",
+      "name": "ETF Amundi Select Div. 30",
+      "price": "24,66 €",
+      "change": "+1,13 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "SCR",
+      "name": "SCOR",
+      "price": "36,08 €",
+      "change": "−0,06 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Cession (rétrocession) de contrats « Postal Life Insurance Policies » entre Japan Post Insurance et SCOR, avec investissement dans un véhicule de réassurance créé par SCOR (communiqué du 27/11).",
+          "url": "https://www.tradingview.com/news/globenewswire:1d46d1b74b858:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ENGI",
+      "name": "Engie",
+      "price": "25,02 €",
+      "change": "+0,77 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "BNP",
+      "name": "BNP Paribas",
+      "price": "91,92 €",
+      "change": "+1,41 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ALHPI",
+      "name": "Hopium",
+      "price": "0,0025 €",
+      "change": "+4,17 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+        }
+      ]
+    }
+  ],
+  "stocks_footnote": "Dividendes/AG du lundi : aucune date vérifiable trouvée dans les 30 jours (n/d).",
+  "trading": {
+    "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+    "events": [
+      {
+        "time": "15h45",
+        "name": "Chicago PMI (novembre)",
+        "detail": "consensus 55 / précédent 55,3",
+        "stars": 2,
+        "in_session": true
+      },
+      {
+        "time": "16h30",
+        "name": "Indice manufacturier Fed de Dallas (novembre)",
+        "detail": "consensus n/d / précédent 13,4",
+        "stars": 2,
+        "in_session": true
+      }
+    ],
+    "countdowns": [
+      {
+        "label": "NFP",
+        "date": "ven. 04/12 14h30",
+        "days": 4
+      },
+      {
+        "label": "FOMC",
+        "date": "mer. 09/12 20h00",
+        "days": 9
+      },
+      {
+        "label": "Rollover ES/NQ/YM",
+        "date": "jeu. 10/12",
+        "days": 10
+      },
+      {
+        "label": "CPI",
+        "date": "jeu. 10/12 14h30",
+        "days": 10
+      }
+    ],
+    "orientation": [
+      {
+        "symbol": "NQ",
+        "supertrend": "up",
+        "level": "26 644",
+        "flux": "up"
+      },
+      {
+        "symbol": "ES",
+        "supertrend": "up",
+        "level": "7 294",
+        "flux": "up"
+      },
+      {
+        "symbol": "YM",
+        "supertrend": "down",
+        "level": "51 089",
+        "flux": "up"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "eco",
+      "icon": "📰",
+      "title": "Éco US/FR",
+      "items": [
+        {
+          "text": "Wall Street vendredi (séance écourtée) : Nasdaq 100 +2,61 % à 26 726, S&P 500 +1,60 % à 7 297 (Dow Jones n/d), les investisseurs revenant sur les valeurs IA après un mois difficile.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N4780QJ:0/",
+          "source": "Reuters"
+        },
+        {
+          "text": "Bourses européennes vendredi : Paris +0,58 %, Londres +0,84 %, Francfort +0,90 %.",
+          "url": "https://www.tradingview.com/news/afp:0f4adbb093f2c:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Le dollar s'apprête à enregistrer son troisième mois de hausse consécutif.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47801R:0/",
+          "source": "Reuters"
+        },
+        {
+          "text": "Demain mardi 1er/12 à 16h00 (en séance) : ISM manufacturier (consensus 55 / précédent 55,5) et JOLTS (7,5 M / 7,523 M).",
+          "source": "Calendrier économique"
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "icon": "🌍",
+      "title": "Géopolitique",
+      "items": []
+    },
+    {
+      "id": "pol",
+      "icon": "🇫🇷",
+      "title": "Politique FR",
+      "items": []
+    },
+    {
+      "id": "mma",
+      "icon": "🥊",
+      "title": "MMA",
+      "items": [
+        {
+          "text": "Prochains combats :",
+          "sub": [
+            {
+              "text": "Gane : prochain combat non trouvé (dernier connu : UFC 334, nuit du 14 au 15/11, contre Josh Hokit)"
+            },
+            {
+              "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+            },
+            {
+              "text": "Duclos : non programmé / non confirmé"
+            },
+            {
+              "text": "Fiorot : battue par Grasso le 12/09 (Noche UFC) ; prochain combat non trouvé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "icon": "🔬",
+      "title": "Science",
+      "items": []
+    }
+  ],
+  "warnings": [
+    "Géopolitique, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides). MMA repris de la veille.",
+    "Dow Jones indisponible ; VIX et indices US = dernière cotation (vendredi, séance écourtée). Dates de dividendes/AG non vérifiées (recherches sans résultat exploitable)."
+  ],
+  "sources": [
+    {
+      "name": "TradingView",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "name": "Reuters"
+    },
+    {
+      "name": "AFP"
+    }
+  ]
+}

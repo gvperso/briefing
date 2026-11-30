@@ -1,221 +1,215 @@
 {
-  "date": "2026-11-27",
-  "date_label": "ven. 27/11/2026",
+  "date": "2026-11-30",
+  "date_label": "lun. 30/11/2026",
   "generated_at": "généré à 6h20",
   "quote": {
-    "text": "Quand un philosophe me répond, je ne comprends plus ma question.",
-    "author": "Pierre Desproges",
-    "work": ""
+    "text": "Faut reconnaître… c'est du brutal !",
+    "author": "Michel Audiard",
+    "work": "Les Tontons flingueurs (1963)"
   },
   "markets": [
     {
       "label": "OAT 10 ans",
-      "value": "4,72 %",
-      "change": "−0,8 pb",
+      "value": "4,71 %",
+      "change": "−1,7 pb",
       "dir": "down"
     },
     {
       "label": "Bund 10 ans",
-      "value": "3,26 %",
-      "change": "+3,6 pb",
+      "value": "3,27 %",
+      "change": "+1,6 pb",
       "dir": "up"
     },
     {
       "label": "Écart OAT-Bund",
-      "value": "147 pb",
+      "value": "143 pb",
       "change": "",
       "dir": "flat"
     },
     {
       "label": "US 10 ans",
-      "value": "4,91 %",
-      "change": "+4,8 pb",
+      "value": "4,95 %",
+      "change": "+1,6 pb",
       "dir": "up"
     },
     {
       "label": "VIX",
-      "value": "28,28",
-      "change": "+7,2 %",
-      "dir": "up",
-      "note": "dernière cotation (mercredi) ; plus haut 34,95"
+      "value": "23,81",
+      "change": "−15,8 %",
+      "dir": "down",
+      "note": "dernière cotation (vendredi) ; plus haut 27,52"
     },
     {
       "label": "EUR/USD",
-      "value": "1,0975",
-      "change": "+0,05 %",
-      "dir": "up"
+      "value": "1,0921",
+      "change": "−0,11 %",
+      "dir": "down"
     }
   ],
   "futures": [
     {
       "symbol": "NQ",
-      "price": "26 808",
-      "change": "+2,71 %",
+      "price": "27 106",
+      "change": "+1,27 %",
       "dir": "up",
-      "range": "25 998–26 819"
+      "range": "26 768–27 120"
     },
     {
       "symbol": "ES",
-      "price": "7 328",
-      "change": "+1,83 %",
+      "price": "7 366",
+      "change": "+0,79 %",
       "dir": "up",
-      "range": "7 187–7 329"
+      "range": "7 309–7 369"
     },
     {
       "symbol": "YM",
-      "price": "50 774",
-      "change": "+1,09 %",
+      "price": "51 002",
+      "change": "+0,36 %",
       "dir": "up",
-      "range": "50 223–50 778"
+      "range": "50 730–51 034"
     }
   ],
   "stocks": [
     {
       "ticker": "GLE",
       "name": "Société Générale",
-      "price": "63,06 €",
-      "change": "+2,82 %",
+      "price": "64,37 €",
+      "change": "+2,08 %",
       "dir": "up"
     },
     {
       "ticker": "ORA",
       "name": "Orange",
       "price": "15,44 €",
-      "change": "+1,11 %",
-      "dir": "up"
+      "change": "0,00 %",
+      "dir": "flat"
     },
     {
       "ticker": "CS",
       "name": "AXA",
-      "price": "45,72 €",
-      "change": "+1,87 %",
+      "price": "45,86 €",
+      "change": "+0,31 %",
       "dir": "up"
     },
     {
       "ticker": "TTE",
       "name": "TotalEnergies",
-      "price": "78,36 €",
-      "change": "+1,40 %",
+      "price": "78,56 €",
+      "change": "+0,26 %",
       "dir": "up"
     },
     {
       "ticker": "ETL",
       "name": "Eutelsat",
-      "price": "1,54 €",
-      "change": "−1,60 %",
-      "dir": "down",
-      "notes": [
-        {
-          "text": "Citée dans le point Reuters du 26/11 sur les changements de recommandations à Paris.",
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N4770F5:0/"
-        }
-      ]
+      "price": "1,59 €",
+      "change": "+3,25 %",
+      "dir": "up"
     },
     {
       "ticker": "SEL",
       "name": "ETF Amundi Select Div. 30",
-      "price": "24,39 €",
-      "change": "+2,01 %",
+      "price": "24,66 €",
+      "change": "+1,13 %",
       "dir": "up"
     },
     {
       "ticker": "SCR",
       "name": "SCOR",
-      "price": "36,10 €",
-      "change": "+1,63 %",
-      "dir": "up"
+      "price": "36,08 €",
+      "change": "−0,06 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Cession (rétrocession) de contrats « Postal Life Insurance Policies » entre Japan Post Insurance et SCOR, avec investissement dans un véhicule de réassurance créé par SCOR (communiqué du 27/11).",
+          "url": "https://www.tradingview.com/news/globenewswire:1d46d1b74b858:0/"
+        }
+      ]
     },
     {
       "ticker": "ENGI",
       "name": "Engie",
-      "price": "24,83 €",
-      "change": "+1,72 %",
+      "price": "25,02 €",
+      "change": "+0,77 %",
       "dir": "up"
     },
     {
       "ticker": "BNP",
       "name": "BNP Paribas",
-      "price": "90,64 €",
-      "change": "+2,74 %",
-      "dir": "up",
-      "notes": [
-        {
-          "text": "BNP Paribas acquiert la startup de services aux entreprises Mūcho (Reuters, 26/11).",
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4762GQ:0/"
-        }
-      ]
+      "price": "91,92 €",
+      "change": "+1,41 %",
+      "dir": "up"
     },
     {
       "ticker": "ALHPI",
       "name": "Hopium",
-      "price": "0,0024 €",
-      "change": "0,00 %",
-      "dir": "flat",
+      "price": "0,0025 €",
+      "change": "+4,17 %",
+      "dir": "up",
       "notes": [
         {
-          "text": "Titre toujours coté, sous 0,01 € ; aucune news de moins de 36 h."
+          "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
         }
       ]
     }
   ],
-  "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+  "stocks_footnote": "Dividendes/AG du lundi : aucune date vérifiable trouvée dans les 30 jours (n/d).",
   "trading": {
     "events_title": "Aucune 3★ aujourd'hui — 2★ :",
     "events": [
       {
-        "time": "14h30",
-        "name": "Balance commerciale des biens (prélim.)",
-        "detail": "consensus −133 Md$ / précédent −134,9 Md$",
+        "time": "15h45",
+        "name": "Chicago PMI (novembre)",
+        "detail": "consensus 55 / précédent 55,3",
         "stars": 2,
-        "in_session": false
+        "in_session": true
+      },
+      {
+        "time": "16h30",
+        "name": "Indice manufacturier Fed de Dallas (novembre)",
+        "detail": "consensus n/d / précédent 13,4",
+        "stars": 2,
+        "in_session": true
       }
     ],
     "countdowns": [
       {
-        "label": "Clôture anticipée Wall Street",
-        "date": "ven. 27/11 19h00",
-        "days": 0,
-        "hot": true,
-        "note": "NYSE ferme à 13h00 ET ; liquidité réduite"
-      },
-      {
         "label": "NFP",
         "date": "ven. 04/12 14h30",
-        "days": 7
+        "days": 4
       },
       {
         "label": "FOMC",
         "date": "mer. 09/12 20h00",
-        "days": 12
+        "days": 9
       },
       {
         "label": "Rollover ES/NQ/YM",
         "date": "jeu. 10/12",
-        "days": 13
+        "days": 10
       },
       {
         "label": "CPI",
         "date": "jeu. 10/12 14h30",
-        "days": 13
+        "days": 10
       }
     ],
     "orientation": [
       {
         "symbol": "NQ",
         "supertrend": "up",
-        "level": "26 412",
+        "level": "26 644",
         "flux": "up"
       },
       {
         "symbol": "ES",
         "supertrend": "up",
-        "level": "7 262",
+        "level": "7 294",
         "flux": "up"
       },
       {
         "symbol": "YM",
-        "supertrend": "up",
-        "level": "50 457",
+        "supertrend": "down",
+        "level": "51 089",
         "flux": "up"
       }
     ]
@@ -227,18 +221,23 @@
       "title": "Éco US/FR",
       "items": [
         {
-          "text": "Bourses européennes jeudi (Wall Street fermée pour Thanksgiving) : CAC 40 +1,61 % à 8 109, Francfort +2,08 %, Londres +1,75 %, dans le sillage du rebond de fin de séance des valeurs IA mercredi.",
-          "url": "https://www.tradingview.com/news/afp:d1459b9bb5b61:0/",
-          "source": "AFP"
-        },
-        {
-          "text": "Wall Street mercredi : Nasdaq 100 −0,64 % (26 047), S&P 500 −0,25 % (7 183). Les futures US rebondissent nettement depuis (NQ +2,7 %).",
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N4761F8:0/",
+          "text": "Wall Street vendredi (séance écourtée) : Nasdaq 100 +2,61 % à 26 726, S&P 500 +1,60 % à 7 297 (Dow Jones n/d), les investisseurs revenant sur les valeurs IA après un mois difficile.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N4780QJ:0/",
           "source": "Reuters"
         },
         {
-          "text": "Séance écourtée aujourd'hui : Wall Street ferme à 19h00 Paris (13h00 ET).",
-          "source": "Calendrier NYSE"
+          "text": "Bourses européennes vendredi : Paris +0,58 %, Londres +0,84 %, Francfort +0,90 %.",
+          "url": "https://www.tradingview.com/news/afp:0f4adbb093f2c:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Le dollar s'apprête à enregistrer son troisième mois de hausse consécutif.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47801R:0/",
+          "source": "Reuters"
+        },
+        {
+          "text": "Demain mardi 1er/12 à 16h00 (en séance) : ISM manufacturier (consensus 55 / précédent 55,5) et JOLTS (7,5 M / 7,523 M).",
+          "source": "Calendrier économique"
         }
       ]
     },
@@ -287,7 +286,7 @@
   ],
   "warnings": [
     "Géopolitique, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides). MMA repris de la veille.",
-    "Dow Jones et Brent indisponibles ; VIX et indices US = dernière cotation (mercredi)."
+    "Dow Jones indisponible ; VIX et indices US = dernière cotation (vendredi, séance écourtée). Dates de dividendes/AG non vérifiées (recherches sans résultat exploitable)."
   ],
   "sources": [
     {
