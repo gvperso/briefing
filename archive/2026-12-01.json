@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-01",
+  "date_label": "mar. 01/12/2026",
+  "generated_at": "généré à 6h20",
+  "quote": {
+    "text": "Essayer, c'est le premier pas vers l'échec.",
+    "author": "Homer Simpson",
+    "work": "Les Simpson (VF)"
+  },
+  "markets": [
+    {
+      "label": "OAT 10 ans",
+      "value": "4,61 %",
+      "change": "−9,5 pb",
+      "dir": "down"
+    },
+    {
+      "label": "Bund 10 ans",
+      "value": "3,24 %",
+      "change": "−3,2 pb",
+      "dir": "down"
+    },
+    {
+      "label": "Écart OAT-Bund",
+      "value": "137 pb",
+      "change": "",
+      "dir": "flat"
+    },
+    {
+      "label": "US 10 ans",
+      "value": "4,98 %",
+      "change": "+1,8 pb",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": "21,95",
+      "change": "−7,8 %",
+      "dir": "down",
+      "note": "plus haut 24,08"
+    },
+    {
+      "label": "EUR/USD",
+      "value": "1,0891",
+      "change": "+0,08 %",
+      "dir": "up"
+    }
+  ],
+  "futures": [
+    {
+      "symbol": "NQ",
+      "price": "27 131",
+      "change": "+0,11 %",
+      "dir": "up",
+      "range": "27 037–27 318"
+    },
+    {
+      "symbol": "ES",
+      "price": "7 361",
+      "change": "+0,14 %",
+      "dir": "up",
+      "range": "7 342–7 384"
+    },
+    {
+      "symbol": "YM",
+      "price": "50 876",
+      "change": "+0,05 %",
+      "dir": "up",
+      "range": "50 814–50 976"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "GLE",
+      "name": "Société Générale",
+      "price": "64,53 €",
+      "change": "+0,25 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ORA",
+      "name": "Orange",
+      "price": "15,34 €",
+      "change": "−0,65 %",
+      "dir": "down"
+    },
+    {
+      "ticker": "CS",
+      "name": "AXA",
+      "price": "45,74 €",
+      "change": "−0,26 %",
+      "dir": "down"
+    },
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "price": "79,14 €",
+      "change": "+0,74 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ETL",
+      "name": "Eutelsat",
+      "price": "1,78 €",
+      "change": "+12,05 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Forte hausse (plus haut 1,78 €, plus bas 1,58 €) ; aucune news datée de moins de 36 h trouvée pour l'expliquer."
+        }
+      ]
+    },
+    {
+      "ticker": "SEL",
+      "name": "Amundi Select Div. 30 (ETF)",
+      "price": "24,54 €",
+      "change": "−0,51 %",
+      "dir": "down"
+    },
+    {
+      "ticker": "SCR",
+      "name": "SCOR",
+      "price": "36,34 €",
+      "change": "+0,72 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ENGI",
+      "name": "Engie",
+      "price": "25,26 €",
+      "change": "+0,96 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "BNP",
+      "name": "BNP Paribas",
+      "price": "91,34 €",
+      "change": "−0,63 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Finalise la cession de BMCI (Maroc) à Holmarcom Finance Company (annonce lundi 30/11).",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B17Q:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ALHPI",
+      "name": "Hopium",
+      "price": "0,0023 €",
+      "change": "−8,00 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+        }
+      ]
+    }
+  ],
+  "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+  "trading": {
+    "events": [
+      {
+        "time": "16h00",
+        "name": "ISM manufacturier (novembre)",
+        "detail": "consensus 55 / précédent 55,5",
+        "stars": 3,
+        "in_session": true
+      },
+      {
+        "time": "16h00",
+        "name": "JOLTS – offres d'emploi (octobre)",
+        "detail": "consensus 7,45 M / précédent 7,523 M",
+        "stars": 3,
+        "in_session": true
+      }
+    ],
+    "countdowns": [
+      {
+        "label": "NFP",
+        "date": "ven. 04/12 14h30",
+        "days": 3
+      },
+      {
+        "label": "FOMC",
+        "date": "mer. 09/12 20h00",
+        "days": 8
+      },
+      {
+        "label": "Rollover ES/NQ/YM",
+        "date": "jeu. 10/12",
+        "days": 9
+      },
+      {
+        "label": "CPI",
+        "date": "jeu. 10/12 14h30",
+        "days": 9
+      }
+    ],
+    "orientation": [
+      {
+        "symbol": "NQ",
+        "supertrend": "up",
+        "level": "26 794",
+        "flux": "up"
+      },
+      {
+        "symbol": "ES",
+        "supertrend": "up",
+        "level": "7 305",
+        "flux": "up"
+      },
+      {
+        "symbol": "YM",
+        "supertrend": "down",
+        "level": "51 089",
+        "flux": "flat"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "eco",
+      "icon": "📰",
+      "title": "Éco US/FR",
+      "items": [
+        {
+          "text": "Wall Street a terminé lundi en hausse : S&P 500 +0,65 % à 7 345, Nasdaq-100 +1,27 % à 27 065 (rebond de l'IA après un mois difficile).",
+          "source": "TradingView"
+        },
+        {
+          "text": "Reuters (30/11) : les marchés US devraient ouvrir en hausse, le secteur de l'IA se stabilisant après une période de forte volatilité.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47B11I:0/",
+          "source": "Reuters"
+        },
+        {
+          "text": "Détente obligataire en Europe : OAT 10 ans −9,5 pb à 4,61 %, Bund −3,2 pb ; écart OAT-Bund 137 pb (143 pb la veille). VIX −7,8 % à 21,95.",
+          "source": "TradingView"
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "icon": "🌍",
+      "title": "Géopolitique",
+      "items": []
+    },
+    {
+      "id": "pol",
+      "icon": "🇫🇷",
+      "title": "Politique FR",
+      "items": []
+    },
+    {
+      "id": "mma",
+      "icon": "🥊",
+      "title": "MMA",
+      "items": [
+        {
+          "text": "Prochains combats :",
+          "sub": [
+            {
+              "text": "Gane : prochain combat non confirmé (dernier : UFC 334, 14-15/11, victoire sur Josh Hokit)"
+            },
+            {
+              "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+            },
+            {
+              "text": "Duclos : non programmé / non confirmé"
+            },
+            {
+              "text": "Fiorot : prochain combat non trouvé (battue par Grasso le 12/09)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "icon": "🔬",
+      "title": "Science",
+      "items": []
+    }
+  ],
+  "warnings": [
+    "Géopolitique, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides). MMA repris de la veille.",
+    "Dow Jones indisponible (clôture Wall Street non chiffrée pour le Dow)."
+  ],
+  "sources": [
+    {
+      "name": "TradingView",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "name": "Reuters"
+    }
+  ]
+}
