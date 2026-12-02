@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-02",
+  "date_label": "mer. 02/12/2026",
+  "generated_at": "généré à 6h20",
+  "quote": {
+    "text": "C'est pas faux.",
+    "author": "Perceval",
+    "work": "Kaamelott (Alexandre Astier)"
+  },
+  "markets": [
+    {
+      "label": "OAT 10 ans",
+      "value": "4,71 %",
+      "change": "+10,3 pb",
+      "dir": "up"
+    },
+    {
+      "label": "Bund 10 ans",
+      "value": "3,34 %",
+      "change": "+9,6 pb",
+      "dir": "up"
+    },
+    {
+      "label": "Écart OAT-Bund",
+      "value": "138 pb",
+      "change": "",
+      "dir": "flat"
+    },
+    {
+      "label": "US 10 ans",
+      "value": "5,07 %",
+      "change": "+0,6 pb",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": "19,25",
+      "change": "−12,3 %",
+      "dir": "down"
+    },
+    {
+      "label": "EUR/USD",
+      "value": "1,0861",
+      "change": "+0,04 %",
+      "dir": "up"
+    }
+  ],
+  "futures": [
+    {
+      "symbol": "NQ",
+      "price": "27 344",
+      "change": "−0,80 %",
+      "dir": "down",
+      "range": "27 274–27 544"
+    },
+    {
+      "symbol": "ES",
+      "price": "7 394",
+      "change": "−0,28 %",
+      "dir": "down",
+      "range": "7 384–7 416"
+    },
+    {
+      "symbol": "YM",
+      "price": "51 011",
+      "change": "+0,06 %",
+      "dir": "up",
+      "range": "50 958–51 038"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "GLE",
+      "name": "Société Générale",
+      "price": "65,86 €",
+      "change": "+2,06 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Reuters : la banque se prépare à un ralentissement du financement des centres de données dédiés à l'IA.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C1ZS:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ORA",
+      "name": "Orange",
+      "price": "15,07 €",
+      "change": "−1,73 %",
+      "dir": "down"
+    },
+    {
+      "ticker": "CS",
+      "name": "AXA",
+      "price": "46,06 €",
+      "change": "+0,70 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "price": "80,47 €",
+      "change": "+1,68 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Fusionne avec RWE trois projets éoliens en mer en Allemagne (cluster de 5 GW).",
+          "url": "https://www.tradingview.com/news/business_wire:2561ff1b5eac0:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ETL",
+      "name": "Eutelsat",
+      "price": "1,70 €",
+      "change": "−4,72 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Repli après +12 % la veille précédente ; aucune news datée de moins de 36 h pour l'expliquer."
+        }
+      ]
+    },
+    {
+      "ticker": "SEL",
+      "name": "Amundi Select Div. 30 (ETF)",
+      "price": "24,75 €",
+      "change": "+0,88 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "SCR",
+      "name": "SCOR",
+      "price": "36,60 €",
+      "change": "+0,72 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "ENGI",
+      "name": "Engie",
+      "price": "25,50 €",
+      "change": "+0,95 %",
+      "dir": "up"
+    },
+    {
+      "ticker": "BNP",
+      "name": "BNP Paribas",
+      "price": "92,76 €",
+      "change": "+1,55 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Finalise la cession de BMCI (Maroc) à Holmarcom Finance Company.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B17Q:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ALHPI",
+      "name": "Hopium",
+      "price": "0,0024 €",
+      "change": "+4,35 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+        }
+      ]
+    }
+  ],
+  "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+  "trading": {
+    "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+    "events": [
+      {
+        "time": "14h15",
+        "name": "ADP – emploi privé (novembre)",
+        "detail": "consensus 80 k / précédent 86 k",
+        "stars": 2,
+        "in_session": false
+      },
+      {
+        "time": "16h30",
+        "name": "EIA – stocks de pétrole brut",
+        "detail": "consensus +1 M / précédent +1,109 M",
+        "stars": 2,
+        "in_session": true
+      },
+      {
+        "time": "16h30",
+        "name": "EIA – stocks d'essence",
+        "detail": "consensus +2,27 M / précédent +1,733 M",
+        "stars": 2,
+        "in_session": true
+      }
+    ],
+    "countdowns": [
+      {
+        "label": "NFP",
+        "date": "ven. 04/12 14h30",
+        "days": 2
+      },
+      {
+        "label": "FOMC",
+        "date": "mer. 09/12 20h00",
+        "days": 7
+      },
+      {
+        "label": "Rollover ES/NQ/YM",
+        "date": "jeu. 10/12",
+        "days": 8
+      },
+      {
+        "label": "CPI",
+        "date": "jeu. 10/12 14h30",
+        "days": 8
+      }
+    ],
+    "orientation": [
+      {
+        "symbol": "NQ",
+        "supertrend": "up",
+        "level": "27 179",
+        "flux": "flat"
+      },
+      {
+        "symbol": "ES",
+        "supertrend": "up",
+        "level": "7 356",
+        "flux": "flat"
+      },
+      {
+        "symbol": "YM",
+        "supertrend": "down",
+        "level": "51 089",
+        "flux": "up"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "eco",
+      "icon": "📰",
+      "title": "Éco US/FR",
+      "items": [
+        {
+          "text": "Wall Street a terminé mardi en hausse : S&P 500 +0,81 % à 7 404, Nasdaq-100 +1,69 % à 27 524 (Dow Jones n/d). Cette nuit, les futures reculent : NQ −0,80 %, ES −0,28 %.",
+          "source": "TradingView"
+        },
+        {
+          "text": "Reuters : les contrats à terme de Wall Street progressent alors que les valeurs liées à l'IA poursuivent leur rebond ; selon J.P. Morgan, Anthropic devrait intégrer le Nasdaq-100 lors du remaniement annuel.",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C138:0/",
+          "source": "Reuters"
+        },
+        {
+          "text": "Tension obligataire en Europe : OAT 10 ans +10,3 pb à 4,71 %, Bund +9,6 pb à 3,34 % ; écart OAT-Bund 138 pb. VIX −12,3 % à 19,25.",
+          "source": "TradingView"
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "icon": "🌍",
+      "title": "Géopolitique",
+      "items": []
+    },
+    {
+      "id": "pol",
+      "icon": "🇫🇷",
+      "title": "Politique FR",
+      "items": []
+    },
+    {
+      "id": "mma",
+      "icon": "🥊",
+      "title": "MMA",
+      "items": [
+        {
+          "text": "Prochains combats :",
+          "sub": [
+            {
+              "text": "Gane : prochain combat non confirmé (dernier : UFC 334, 14-15/11, victoire sur Josh Hokit)"
+            },
+            {
+              "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+            },
+            {
+              "text": "Duclos : non programmé / non confirmé"
+            },
+            {
+              "text": "Fiorot : prochain combat non trouvé (battue par Grasso le 12/09)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "icon": "🔬",
+      "title": "Science",
+      "items": []
+    }
+  ],
+  "warnings": [
+    "Géopolitique, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides). MMA repris de la veille.",
+    "Dow Jones indisponible (clôture Wall Street non chiffrée pour le Dow)."
+  ],
+  "sources": [
+    {
+      "name": "TradingView",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "name": "Reuters"
+    }
+  ]
+}
