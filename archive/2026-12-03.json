@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-03",
+ "date_label": "jeu. 03/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Les technocrates, si on leur donnait le Sahara, dans cinq ans il faudrait qu'ils achètent du sable ailleurs.",
+  "author": "Coluche",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,58 %",
+   "change": "−13,8 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,32 %",
+   "change": "−2,1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "126 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "5,08 %",
+   "change": "+1,2 pb",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "18,37",
+   "change": "−4,6 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0817",
+   "change": "−0,20 %",
+   "dir": "down"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "27 578",
+   "change": "+0,59 %",
+   "dir": "up",
+   "range": "27 193–27 611"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 422",
+   "change": "+0,09 %",
+   "dir": "up",
+   "range": "7 376–7 425"
+  },
+  {
+   "symbol": "YM",
+   "price": "51 143",
+   "change": "−0,37 %",
+   "dir": "down",
+   "range": "51 059–51 203"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "68,07 €",
+   "change": "+3,36 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Annonce un rachat d'actions exceptionnel de 1,25 Md€ (Reuters, mer. soir).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1SK:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,24 €",
+   "change": "+1,09 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Devient le deuxième partenaire premium des JO 2030 (AFP).",
+     "url": "https://www.tradingview.com/news/afp:fb5e86f7ea150:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "47,00 €",
+   "change": "+2,04 %",
+   "dir": "up"
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "82,25 €",
+   "change": "+2,21 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Rachète les actifs solaires de l'allemand Enerparc (Reuters/AFP).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C1C6:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,73 €",
+   "change": "+2,12 %",
+   "dir": "up"
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30 (ETF)",
+   "price": "24,95 €",
+   "change": "+0,79 %",
+   "dir": "up"
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "36,56 €",
+   "change": "−0,11 %",
+   "dir": "down"
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,31 €",
+   "change": "+3,18 %",
+   "dir": "up"
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "94,41 €",
+   "change": "+1,78 %",
+   "dir": "up"
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0024 €",
+   "change": "0,00 %",
+   "dir": "flat",
+   "notes": [
+    {
+     "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events": [
+   {
+    "time": "16h00",
+    "name": "ISM Services PMI (novembre)",
+    "detail": "consensus 54,5 / précédent 54,5",
+    "stars": 3,
+    "in_session": true
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "NFP",
+    "date": "ven. 04/12 14h30",
+    "days": 1
+   },
+   {
+    "label": "FOMC",
+    "date": "mer. 09/12 20h00",
+    "days": 6
+   },
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "jeu. 10/12",
+    "days": 7
+   },
+   {
+    "label": "CPI",
+    "date": "jeu. 10/12 14h30",
+    "days": 7
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "up",
+    "level": "27 224",
+    "flux": "up"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 446",
+    "flux": "up"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "51 005",
+    "flux": "flat"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a clôturé mercredi en ordre dispersé : S&P 500 −0,04 % à 7 401, Nasdaq-100 −0,57 % à 27 368 (Dow Jones n/d) ; le rebond des valeurs IA s'est essoufflé. Cette nuit les futures rebondissent : NQ +0,59 %, ES +0,09 %, YM −0,37 %.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47D1IR:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Détente obligataire : OAT 10 ans −13,8 pb à 4,58 %, Bund −2,1 pb à 3,32 % ; l'écart OAT-Bund revient à 126 pb (138 pb la veille). VIX −4,6 % à 18,37.",
+     "source": "TradingView"
+    },
+    {
+     "text": "Séance de jeudi : ISM Services à 16h00 (en séance), puis NFP vendredi 14h30 ; décision de la Fed mercredi prochain.",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": []
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": []
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : prochain combat non confirmé (dernier : UFC 334, 14-15/11, victoire sur Josh Hokit)"
+      },
+      {
+       "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+      },
+      {
+       "text": "Duclos : non programmé / non confirmé"
+      },
+      {
+       "text": "Fiorot : prochain combat non trouvé (battue par Grasso le 12/09)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Géopolitique, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides). MMA repris de la veille.",
+  "Dow Jones indisponible (clôture non chiffrée)."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
+  },
+  {
+   "name": "Reuters"
+  },
+  {
+   "name": "AFP"
+  }
+ ]
+}
