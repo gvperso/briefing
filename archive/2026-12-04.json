@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-04",
+ "date_label": "ven. 04/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Rien ne sert de penser, il faut réfléchir avant.",
+  "author": "Pierre Dac",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,61 %",
+   "change": "+3,0 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,29 %",
+   "change": "−2,7 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "132 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "5,07 %",
+   "change": "−2,7 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "18,45",
+   "change": "+0,4 %",
+   "dir": "up"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0812",
+   "change": "−0,05 %",
+   "dir": "down"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "27 093",
+   "change": "−2,04 %",
+   "dir": "down",
+   "range": "27 078–27 737"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 342",
+   "change": "−1,00 %",
+   "dir": "down",
+   "range": "7 339–7 420"
+  },
+  {
+   "symbol": "YM",
+   "price": "51 017",
+   "change": "−0,43 %",
+   "dir": "down",
+   "range": "50 978–51 241"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "68,45 €",
+   "change": "+0,56 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Programme de rachat d'actions exceptionnel de 1,25 Md€ annoncé mercredi soir (Reuters).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1SK:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "14,97 €",
+   "change": "−1,74 %",
+   "dir": "down"
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "46,04 €",
+   "change": "−2,04 %",
+   "dir": "down"
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "80,92 €",
+   "change": "−1,62 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Décision finale d'investissement sur les champs gaziers de Teja et Pepulut (Malaisie) pour alimenter Malaysia LNG (Reuters).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E12Z:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,73 €",
+   "change": "−0,35 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Va lancer 32 satellites « à partir de » dimanche (AFP).",
+     "url": "https://www.tradingview.com/news/afp:cfbbccc3d7c02:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30 (ETF)",
+   "price": "24,70 €",
+   "change": "−0,98 %",
+   "dir": "down"
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "35,62 €",
+   "change": "−2,57 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Plan stratégique « Uplift 2029 » : objectifs financiers relevés, RoE visé > 14 % par an sur 2027-2029 (Reuters/AFP).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0AO:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,23 €",
+   "change": "−0,30 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Entre sur le marché brésilien du stockage par batteries avec 370 MW de projets (Reuters).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1YA:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "93,50 €",
+   "change": "−0,96 %",
+   "dir": "down"
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0022 €",
+   "change": "−8,33 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events": [
+   {
+    "time": "14h30",
+    "name": "Non-Farm Payrolls (novembre)",
+    "detail": "consensus 90 k / précédent 165 k",
+    "stars": 3,
+    "in_session": false
+   },
+   {
+    "time": "14h30",
+    "name": "Taux de chômage (novembre)",
+    "detail": "consensus 4,1 % / précédent 4,1 %",
+    "stars": 3,
+    "in_session": false
+   },
+   {
+    "time": "16h00",
+    "name": "Michigan Consumer Sentiment (prél. décembre)",
+    "detail": "consensus 53 / précédent 51",
+    "stars": 3,
+    "in_session": true
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "NFP",
+    "date": "ven. 04/12 14h30",
+    "days": 0
+   },
+   {
+    "label": "FOMC",
+    "date": "mer. 09/12 20h00",
+    "days": 5
+   },
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "jeu. 10/12",
+    "days": 6
+   },
+   {
+    "label": "CPI",
+    "date": "jeu. 10/12 14h30",
+    "days": 6
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "down",
+    "level": "27 578",
+    "flux": "flat"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 408",
+    "flux": "down"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "50 883",
+    "flux": "flat"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a clôturé jeudi en ordre dispersé après l'audition de Jensen Huang (Nvidia) au Sénat : S&P 500 +0,06 % à 7 406, Nasdaq-100 +0,89 % à 27 611, Dow Jones −0,20 % à 51 157.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E18V:0-us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Cette nuit les futures reculent nettement (NQ −2,04 %, ES −1,00 %, YM −0,43 %) : les gains boursiers se sont inversés sur des inquiétudes autour de l'IA, et le bitcoin prolonge sa baisse sur des craintes liées au chiffrement. NFP à 14h30 (consensus 90 k).",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F01T:0-stocks-reverse-gain-on-ai-jitters-bitcoin-extends-fall-on-encryption-fear/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Anthropic intègre l'indice Nasdaq-100.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47F01D:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Obligations : OAT 10 ans +3,0 pb à 4,61 %, Bund −2,7 pb à 3,29 % ; l'écart OAT-Bund s'élargit à 132 pb (126 pb la veille). US 10 ans −2,7 pb à 5,07 %.",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Pétrole : le Brent prolonge sa baisse (autour de 92 $) ; l'offre américaine croissante compense les perturbations au Moyen-Orient et les tensions États-Unis–Iran.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F018:0-oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": []
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : prochain combat non confirmé (dernier : UFC 334, 14-15/11, victoire sur Josh Hokit)"
+      },
+      {
+       "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+      },
+      {
+       "text": "Duclos : non programmé / non confirmé"
+      },
+      {
+       "text": "Fiorot : prochain combat non trouvé (battue par Grasso le 12/09)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Ukraine/Russie, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides ou partielles). MMA repris de la veille."
+ ],
+ "sources": [
+  "TradingView",
+  "Reuters",
+  "AFP"
+ ]
+}
