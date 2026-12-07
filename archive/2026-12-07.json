@@ -188,8 +188,9 @@
    },
    {
     "label": "Rollover ES/NQ/YM",
-    "date": "jeu. 10/12",
-    "days": 3
+    "date": "lun. 14/12",
+    "days": 7,
+    "note": "Bascule CME vers les contrats de mars (H7) ; expiration des Z6 ven. 18/12 à 15h30 Paris"
    },
    {
     "label": "NFP",
