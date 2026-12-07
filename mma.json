@@ -1,17 +1,25 @@
 {
   "_doc": "Suivi des combats MMA. Mis à jour par la tâche quotidienne uniquement sur information datée et sourcée. Ne jamais remplacer un combat programmé par « non programmé » sans article annonçant son annulation.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "fighters": [
     {
       "name": "Ciryl Gane",
       "next": null,
-      "last": {"date": "2026-11-14", "text": "Victoire contre Josh Hokit (décision unanime), UFC 334, Madison Square Garden — conserve le titre des lourds"},
+      "last": {
+        "date": "2026-11-14",
+        "text": "Victoire contre Josh Hokit (décision unanime), UFC 334, Madison Square Garden — conserve le titre des lourds"
+      },
       "notes": "Revanche contre Hokit évoquée par son coach Fernand Lopez ; rien d'officiel.",
       "source": "https://mmasucka.com/news/ciryl-ganes-coach-reveals-ufc-wants-josh-hokit-rematch-despite-tom-aspinall-promise/"
     },
     {
       "name": "Benoît Saint-Denis (BSD)",
-      "next": {"date": "2027-02-07", "opponent": "Quillan Salkilld", "event": "UFC Fight Night Sydney (main event, 5 rounds), Afterpay Arena", "note": "dimanche 7/02 heure de Sydney (samedi 6/02 heure US)"},
+      "next": {
+        "date": "2027-02-07",
+        "opponent": "Quillan Salkilld",
+        "event": "UFC Fight Night Sydney (main event, 5 rounds), Afterpay Arena",
+        "note": "dimanche 7/02 heure de Sydney (samedi 6/02 heure US)"
+      },
       "last": null,
       "notes": "",
       "source": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
@@ -19,14 +27,20 @@
     {
       "name": "Mathieu « Lehto » Duclos",
       "next": null,
-      "last": {"date": "2026-12-05", "text": "Victoire contre Modestino Rodrigues, UFC Fight Night Riyad (Adesanya vs Magomedov), ANB Arena"},
-      "notes": "Résultat à détailler (méthode, round) au prochain briefing.",
+      "last": {
+        "date": "2026-12-05",
+        "text": "Victoire contre Modestino Rodrigues (décision unanime, 3 rounds), UFC Fight Night Riyad, ANB Arena"
+      },
+      "notes": "Résultat issu d'un seul agrégateur ; nom de l'affiche contradictoire entre sources.",
       "source": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
     },
     {
       "name": "Manon Fiorot",
       "next": null,
-      "last": {"date": "2026-09-12", "text": "Défaite contre Alexa Grasso (décision unanime), Noche UFC"},
+      "last": {
+        "date": "2026-09-12",
+        "text": "Défaite contre Alexa Grasso (décision unanime), Noche UFC"
+      },
       "notes": "",
       "source": "https://dicodusport.fr/blog/manon-fiorot-tombe-logiquement-face-a-alexa-grasso-a-lufc-noche/"
     }

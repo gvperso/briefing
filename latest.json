@@ -1,245 +1,220 @@
 {
- "date": "2026-12-04",
- "date_label": "ven. 04/12/2026",
- "generated_at": "généré à 6h20",
+ "date": "2026-12-07",
+ "date_label": "lun. 07/12/2026",
+ "generated_at": "généré à 6h15",
  "quote": {
-  "text": "Rien ne sert de penser, il faut réfléchir avant.",
-  "author": "Pierre Dac",
+  "text": "Mozart était tellement précoce qu'à 35 ans il était déjà mort.",
+  "author": "Pierre Desproges",
   "work": ""
  },
  "markets": [
   {
    "label": "OAT 10 ans",
-   "value": "4,61 %",
-   "change": "+3,0 pb",
-   "dir": "up"
+   "value": "4,54 %",
+   "change": "−7 pb",
+   "dir": "down"
   },
   {
    "label": "Bund 10 ans",
-   "value": "3,29 %",
-   "change": "−2,7 pb",
+   "value": "3,23 %",
+   "change": "−6 pb",
    "dir": "down"
   },
   {
    "label": "Écart OAT-Bund",
-   "value": "132 pb",
+   "value": "130 pb",
    "change": "",
    "dir": "flat"
   },
   {
    "label": "US 10 ans",
-   "value": "5,07 %",
-   "change": "−2,7 pb",
-   "dir": "down"
+   "value": "5,04 %",
+   "change": "+2 pb",
+   "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "18,45",
-   "change": "+0,4 %",
+   "value": "21,66",
+   "change": "+17,40 %",
    "dir": "up"
   },
   {
    "label": "EUR/USD",
-   "value": "1,0812",
-   "change": "−0,05 %",
+   "value": "1,0820",
+   "change": "−0,06 %",
    "dir": "down"
   }
  ],
  "futures": [
   {
    "symbol": "NQ",
-   "price": "27 093",
-   "change": "−2,04 %",
+   "price": "26 786",
+   "change": "−0,56 %",
    "dir": "down",
-   "range": "27 078–27 737"
+   "range": "26 622–27 120"
   },
   {
    "symbol": "ES",
-   "price": "7 342",
-   "change": "−1,00 %",
+   "price": "7 279",
+   "change": "−0,35 %",
    "dir": "down",
-   "range": "7 339–7 420"
+   "range": "7 264–7 331"
   },
   {
    "symbol": "YM",
-   "price": "51 017",
-   "change": "−0,43 %",
+   "price": "50 623",
+   "change": "−0,37 %",
    "dir": "down",
-   "range": "50 978–51 241"
+   "range": "50 569–50 902"
   }
  ],
  "stocks": [
   {
    "ticker": "GLE",
    "name": "Société Générale",
-   "price": "68,45 €",
-   "change": "+0,56 %",
-   "dir": "up",
-   "notes": [
-    {
-     "text": "Programme de rachat d'actions exceptionnel de 1,25 Md€ annoncé mercredi soir (Reuters).",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1SK:0/"
-    }
-   ]
+   "price": "67,85 €",
+   "change": "−0,88 %",
+   "dir": "down",
+   "notes": []
   },
   {
    "ticker": "ORA",
    "name": "Orange",
-   "price": "14,97 €",
-   "change": "−1,74 %",
-   "dir": "down"
+   "price": "15,15 €",
+   "change": "+1,20 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "CS",
    "name": "AXA",
-   "price": "46,04 €",
-   "change": "−2,04 %",
-   "dir": "down"
+   "price": "46,39 €",
+   "change": "+0,76 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "TTE",
    "name": "TotalEnergies",
-   "price": "80,92 €",
-   "change": "−1,62 %",
+   "price": "80,55 €",
+   "change": "−0,46 %",
    "dir": "down",
-   "notes": [
-    {
-     "text": "Décision finale d'investissement sur les champs gaziers de Teja et Pepulut (Malaisie) pour alimenter Malaysia LNG (Reuters).",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E12Z:0/"
-    }
-   ]
+   "notes": []
   },
   {
    "ticker": "ETL",
    "name": "Eutelsat",
-   "price": "1,73 €",
-   "change": "−0,35 %",
+   "price": "1,69 €",
+   "change": "−2,06 %",
    "dir": "down",
-   "notes": [
-    {
-     "text": "Va lancer 32 satellites « à partir de » dimanche (AFP).",
-     "url": "https://www.tradingview.com/news/afp:cfbbccc3d7c02:0/"
-    }
-   ]
+   "notes": []
   },
   {
    "ticker": "SEL",
    "name": "Amundi Select Div. 30 (ETF)",
-   "price": "24,70 €",
-   "change": "−0,98 %",
-   "dir": "down"
+   "price": "24,77 €",
+   "change": "+0,28 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "SCR",
    "name": "SCOR",
-   "price": "35,62 €",
-   "change": "−2,57 %",
-   "dir": "down",
-   "notes": [
-    {
-     "text": "Plan stratégique « Uplift 2029 » : objectifs financiers relevés, RoE visé > 14 % par an sur 2027-2029 (Reuters/AFP).",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0AO:0/"
-    }
-   ]
+   "price": "35,98 €",
+   "change": "+1,01 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "ENGI",
    "name": "Engie",
-   "price": "26,23 €",
-   "change": "−0,30 %",
-   "dir": "down",
-   "notes": [
-    {
-     "text": "Entre sur le marché brésilien du stockage par batteries avec 370 MW de projets (Reuters).",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1YA:0/"
-    }
-   ]
+   "price": "26,32 €",
+   "change": "+0,34 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "BNP",
    "name": "BNP Paribas",
-   "price": "93,50 €",
-   "change": "−0,96 %",
-   "dir": "down"
+   "price": "93,44 €",
+   "change": "−0,06 %",
+   "dir": "down",
+   "notes": []
   },
   {
    "ticker": "ALHPI",
    "name": "Hopium",
    "price": "0,0022 €",
-   "change": "−8,33 %",
-   "dir": "down",
+   "change": "0,00 %",
+   "dir": "flat",
    "notes": [
     {
-     "text": "Titre toujours coté, sous 0,01 € ; aucune news récente."
+     "text": "Cours quasi nul ; symbole toujours coté chez TradingView, statut à surveiller."
     }
    ]
   }
  ],
- "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi : vérification non aboutie ce 07/12 (voir avertissements).",
  "trading": {
+  "events_title": "Aucune 3★ aujourd'hui — 2★ :",
   "events": [
    {
-    "time": "14h30",
-    "name": "Non-Farm Payrolls (novembre)",
-    "detail": "consensus 90 k / précédent 165 k",
-    "stars": 3,
-    "in_session": false
-   },
-   {
-    "time": "14h30",
-    "name": "Taux de chômage (novembre)",
-    "detail": "consensus 4,1 % / précédent 4,1 %",
-    "stars": 3,
-    "in_session": false
-   },
-   {
-    "time": "16h00",
-    "name": "Michigan Consumer Sentiment (prél. décembre)",
-    "detail": "consensus 53 / précédent 51",
-    "stars": 3,
+    "time": "17h00",
+    "name": "Anticipations d'inflation à 1 an (NY Fed)",
+    "detail": "précédent 3,9 %",
+    "stars": 2,
     "in_session": true
+   },
+   {
+    "time": "19h00",
+    "name": "Adjudication Treasury 3 ans",
+    "detail": "",
+    "stars": 2,
+    "in_session": false
    }
   ],
   "countdowns": [
    {
-    "label": "NFP",
-    "date": "ven. 04/12 14h30",
-    "days": 0
-   },
-   {
-    "label": "FOMC",
+    "label": "FOMC (décision de taux)",
     "date": "mer. 09/12 20h00",
-    "days": 5
-   },
-   {
-    "label": "Rollover ES/NQ/YM",
-    "date": "jeu. 10/12",
-    "days": 6
+    "days": 2,
+    "note": "Hausse de 25 pb attendue (fourchette 4,00–4,25 %) ; certaines sources donnent le 10/12, à vérifier"
    },
    {
     "label": "CPI",
     "date": "jeu. 10/12 14h30",
-    "days": 6
+    "days": 3,
+    "note": "Consensus MoM −0,1 % / YoY 3,7 % ; core MoM 0,2 %"
+   },
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "jeu. 10/12",
+    "days": 3
+   },
+   {
+    "label": "NFP",
+    "date": "hors fenêtre 31 j",
+    "days": null
    }
   ],
   "orientation": [
    {
     "symbol": "NQ",
     "supertrend": "down",
-    "level": "27 578",
-    "flux": "flat"
+    "level": "27 298",
+    "flux": "down"
    },
    {
     "symbol": "ES",
     "supertrend": "down",
-    "level": "7 408",
+    "level": "7 357",
     "flux": "down"
    },
    {
     "symbol": "YM",
-    "supertrend": "up",
-    "level": "50 883",
-    "flux": "flat"
+    "supertrend": "down",
+    "level": "51 001",
+    "flux": "down"
    }
   ]
  },
@@ -250,22 +225,17 @@
    "title": "Éco US/FR",
    "items": [
     {
-     "text": "Wall Street a clôturé jeudi en ordre dispersé après l'audition de Jensen Huang (Nvidia) au Sénat : S&P 500 +0,06 % à 7 406, Nasdaq-100 +0,89 % à 27 611, Dow Jones −0,20 % à 51 157.",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E18V:0-us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump/",
-     "source": "Reuters"
+     "text": "Wall Street vendredi : Nasdaq-100 −2,59 % (26 895), S&P 500 −1,47 % (7 297), Dow −0,77 % (50 761). Nvidia chute d'environ 8 % après une info Semafor sur un possible retard de son dépôt trimestriel ; le WSJ affirme qu'OpenAI rate son objectif de revenus (≈50 Md$ annualisés fin novembre).",
+     "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+     "source": "SiliconANGLE"
     },
     {
-     "text": "Cette nuit les futures reculent nettement (NQ −2,04 %, ES −1,00 %, YM −0,43 %) : les gains boursiers se sont inversés sur des inquiétudes autour de l'IA, et le bitcoin prolonge sa baisse sur des craintes liées au chiffrement. NFP à 14h30 (consensus 90 k).",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F01T:0-stocks-reverse-gain-on-ai-jitters-bitcoin-extends-fall-on-encryption-fear/",
-     "source": "Reuters"
+     "text": "Emploi US novembre : −6 000 postes (attendu +90 000), chômage 4,0 %. La Fed est attendue en hausse de 25 pb cette semaine (4,00–4,25 %), avec deux hausses encore anticipées en 2027.",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027",
+     "source": "Reuters via Kitco"
     },
     {
-     "text": "Anthropic intègre l'indice Nasdaq-100.",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47F01D:0/",
-     "source": "Reuters"
-    },
-    {
-     "text": "Obligations : OAT 10 ans +3,0 pb à 4,61 %, Bund −2,7 pb à 3,29 % ; l'écart OAT-Bund s'élargit à 132 pb (126 pb la veille). US 10 ans −2,7 pb à 5,07 %.",
+     "text": "Ce matin : futures NQ −0,56 %, VIX 21,66 (+17 %), US 10 ans à 5,04 %. CAC 40 à 8 347 (−0,22 %) à la dernière cotation ; OAT 10 ans 4,54 % (−7 pb).",
      "source": "TradingView"
     }
    ]
@@ -274,19 +244,19 @@
    "id": "geo",
    "icon": "🌍",
    "title": "Géopolitique",
-   "items": [
-    {
-     "text": "Pétrole : le Brent prolonge sa baisse (autour de 92 $) ; l'offre américaine croissante compense les perturbations au Moyen-Orient et les tensions États-Unis–Iran.",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F018:0-oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions/",
-     "source": "Reuters"
-    }
-   ]
+   "items": []
   },
   {
    "id": "pol",
    "icon": "🇫🇷",
    "title": "Politique FR",
-   "items": []
+   "items": [
+    {
+     "text": "Budget 2027 : vote du budget de l'État au Sénat prévu le 09/12 (J−2) ; Sébastien Lecornu dit le 01/12 qu'il évoquera le 49.3 en Conseil des ministres pour une adoption avant Noël, en négociant d'abord avec le PS et le RN pour éviter une censure.",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+     "source": "LCP"
+    }
+   ]
   },
   {
    "id": "mma",
@@ -294,19 +264,23 @@
    "title": "MMA",
    "items": [
     {
+     "text": "Samedi 05/12 : Mathieu « Lehto » Duclos bat Modestino Rodrigues par décision unanime (3 rounds), UFC Fight Night Riyad, ANB Arena.",
+     "url": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
+    },
+    {
      "text": "Prochains combats :",
      "sub": [
       {
-       "text": "Gane : prochain combat non confirmé (dernier : UFC 334, 14-15/11, victoire sur Josh Hokit)"
+       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
       },
       {
-       "text": "Saint-Denis : non programmé (défait par Pimblett le 11/07)"
+       "text": "Saint-Denis : 07/02/2027 (J−62) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds) ; samedi 06/02 heure US"
       },
       {
-       "text": "Duclos : non programmé / non confirmé"
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, 05/12/2026)"
       },
       {
-       "text": "Fiorot : prochain combat non trouvé (battue par Grasso le 12/09)"
+       "text": "Fiorot : non programmé (dernier combat : défaite contre Alexa Grasso, décision unanime, Noche UFC, 12/09/2026)"
       }
      ]
     }
@@ -316,15 +290,45 @@
    "id": "sci",
    "icon": "🔬",
    "title": "Science",
-   "items": []
+   "items": [
+    {
+     "text": "Eutelsat annonçait (AFP, 03/12) le lancement de 32 satellites OneWeb « à partir de dimanche » 06/12 ; réussite du lancement à confirmer.",
+     "source": "AFP"
+    }
+   ]
   }
  ],
  "warnings": [
-  "Ukraine/Russie, politique FR et science : aucune info datée de moins de 24-48 h vérifiée ce matin (rubriques vides ou partielles). MMA repris de la veille."
+  "Géopolitique : aucune source datée de moins de 36 h trouvée (derniers points disponibles du 02-03/12, écartés).",
+  "Dividendes/AG du lundi non vérifiés : recherches web sans extraits exploitables.",
+  "Date FOMC divergente : TradingView 09/12 20h00 Paris, d'autres sources 10/12.",
+  "Résultat Duclos issu d'un seul agrégateur (statsniper) ; nom de l'affiche contradictoire entre sources (Adesanya vs Kopylov / Magomedov).",
+  "Fiorot : aucune info récente vérifiée, valeur existante conservée.",
+  "Science : peu d'infos datées de moins de 48 h."
  ],
  "sources": [
-  "TradingView",
-  "Reuters",
-  "AFP"
+  {
+   "name": "TradingView"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+  },
+  {
+   "name": "Kitco / Reuters",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027"
+  },
+  {
+   "name": "LCP",
+   "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+  },
+  {
+   "name": "Statsniper",
+   "url": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com/athlete/ciryl-gane"
+  }
  ]
 }
