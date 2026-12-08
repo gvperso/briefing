@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-08",
+ "date_label": "mar. 08/12/2026",
+ "generated_at": "généré à 6h15",
+ "quote": {
+  "id": 8,
+  "text": "Monsieur Esnault, si la connerie n'est pas remboursée par les assurances sociales, vous finirez sur la paille !",
+  "author": "Michel Audiard",
+  "work": "Un singe en hiver (1962)"
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,46 %",
+   "change": "−7 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,21 %",
+   "change": "−2 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "125 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "5,00 %",
+   "change": "−0,4 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "23,25",
+   "change": "+7,34 %",
+   "dir": "up"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0861",
+   "change": "−0,09 %",
+   "dir": "down"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "26 670,5",
+   "change": "+0,68 %",
+   "dir": "up",
+   "range": "26 412–26 700"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 253,25",
+   "change": "+0,30 %",
+   "dir": "up",
+   "range": "7 212–7 256"
+  },
+  {
+   "symbol": "YM",
+   "price": "50 520",
+   "change": "+0,08 %",
+   "dir": "up",
+   "range": "50 370–50 542"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "69,80 €",
+   "change": "+2,87 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,38 €",
+   "change": "+1,49 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "47,15 €",
+   "change": "+1,64 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "81,05 €",
+   "change": "+0,62 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Titre dans le vert malgré une dégradation de recommandation (lundi)",
+     "url": "https://www.tradingview.com/news/boursier_com:8cb9724c6b858:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,66 €",
+   "change": "−1,63 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Lancement réussi du premier lot de 32 satellites OneWeb modernisés (Falcon 9, lundi)",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0XD:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi ETF Select Div. 30",
+   "price": "24,88 €",
+   "change": "+0,42 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,24 €",
+   "change": "+3,50 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,51 €",
+   "change": "+0,72 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "94,24 €",
+   "change": "+0,86 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0023 €",
+   "change": "+4,55 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Cours quasi nul ; aucune news récente (dernier communiqué : plan de redressement modifié approuvé)"
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Cours = clôture de lundi 07/12. Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+  "events": [
+   {
+    "time": "14h15",
+    "name": "ADP emploi hebdomadaire",
+    "detail": "précédent 21 000",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "14h30",
+    "name": "Balance commerciale (oct.)",
+    "detail": "consensus −119,3 Md$ / précédent −105 Md$",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "14h30",
+    "name": "Coûts unitaires du travail T3 (révisé)",
+    "detail": "consensus −1,5 % / précédent 1,9 %",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "19h00",
+    "name": "Adjudication Treasury 10 ans",
+    "detail": "",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "22h30",
+    "name": "Stocks de pétrole brut API",
+    "detail": "consensus +1,5 M / précédent −1,19 M",
+    "stars": 2,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 14/12",
+    "days": 6,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
+   },
+   {
+    "label": "NFP",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   },
+   {
+    "label": "CPI",
+    "date": "jeu. 10/12 14h30",
+    "days": 2
+   },
+   {
+    "label": "FOMC",
+    "date": "mer. 09/12 20h00",
+    "days": 1
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "down",
+    "level": "26 875",
+    "flux": "flat"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 292",
+    "flux": "flat"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "down",
+    "level": "50 783",
+    "flux": "down"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street lundi : Nasdaq-100 −1,64 % (26 454), S&P 500 −1,02 % (7 222,5), après la chute de vendredi (−2,59 % et −1,47 %). Dow Jones n/d. VIX 23,25.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
+    },
+    {
+     "text": "Fed : une hausse de 25 pb est largement attendue mercredi (décision 20h00 Paris), malgré −6 000 emplois en novembre ; Trump réclame des baisses de taux. CPI jeudi 14h30.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
+    },
+    {
+     "text": "Nvidia a retardé son dépôt trimestriel (faiblesses de contrôle comptable) et promet le rapport d'ici mercredi ; le ministre de la Justice dit n'avoir aucune preuve de conduite criminelle. Pression sur les valeurs IA.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Moyen-Orient : le Brent gagne 1,8 % à 93,29 $ lundi sur de nouvelles craintes pour le transport maritime. Titre Al Jazeera du 7/12 : pétrolier touché à Ormuz, plus de 500 sites houthis ciblés au Yémen, F-16 américain abattu près d'Ormuz (titre seul, détails non lus).",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
+     "source": "Al Jazeera / Invezz"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": []
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit par décision unanime, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "Saint-Denis : 07/02/2027 (J−61) contre Quillan Salkilld — UFC Fight Night Sydney, main event (heure de Sydney)"
+      },
+      {
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues par décision unanime, UFC Arabie saoudite, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmée (dernier combat : défaite contre Alexa Grasso par décision unanime, Noche UFC, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": [
+    {
+     "text": "Premières images du télescope Nancy Grace Roman (NASA) présentées lundi : nébuleuse Carina, centre de la Voie lactée (plus de 300 millions d'étoiles, 10 milliards de pixels), Grand Nuage de Magellan ; champ de vue au moins 100 fois celui de Hubble.",
+     "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos",
+     "source": "Spaceflight Now"
+    },
+    {
+     "text": "SpaceX a lancé 32 satellites OneWeb pour Eutelsat (Falcon 9, Vandenberg), premier lot du renouvellement de la constellation ; 9e vol du booster.",
+     "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "source": "Spaceflight Now"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "Ukraine/Russie : aucune info de moins de 36 h confirmée (dernières sources du 5/12), rien affiché.",
+  "Politique FR : aucune info datée de moins de 36 h trouvée, rubrique vide.",
+  "Dow Jones (TVC:DJI) indisponible sur TradingView.",
+  "NFP (prochain vendredi 8/01/2027 probable) absent du calendrier TradingView sur 31 jours.",
+  "Géopolitique Iran : seul le titre du live Al Jazeera du 7/12 a pu être lu."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
+  },
+  {
+   "name": "Invezz",
+   "url": "https://invezz.com/fr/"
+  },
+  {
+   "name": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "Cageside Press",
+   "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-matthieu-duclos-takes-decision-over-modestino-rodrigues/"
+  }
+ ]
+}

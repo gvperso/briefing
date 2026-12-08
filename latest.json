@@ -1,220 +1,250 @@
 {
- "date": "2026-12-07",
- "date_label": "lun. 07/12/2026",
+ "date": "2026-12-08",
+ "date_label": "mar. 08/12/2026",
  "generated_at": "généré à 6h15",
  "quote": {
-  "text": "Mozart était tellement précoce qu'à 35 ans il était déjà mort.",
-  "author": "Pierre Desproges",
-  "work": ""
+  "id": 8,
+  "text": "Monsieur Esnault, si la connerie n'est pas remboursée par les assurances sociales, vous finirez sur la paille !",
+  "author": "Michel Audiard",
+  "work": "Un singe en hiver (1962)"
  },
  "markets": [
   {
    "label": "OAT 10 ans",
-   "value": "4,54 %",
+   "value": "4,46 %",
    "change": "−7 pb",
    "dir": "down"
   },
   {
    "label": "Bund 10 ans",
-   "value": "3,23 %",
-   "change": "−6 pb",
+   "value": "3,21 %",
+   "change": "−2 pb",
    "dir": "down"
   },
   {
    "label": "Écart OAT-Bund",
-   "value": "130 pb",
+   "value": "125 pb",
    "change": "",
    "dir": "flat"
   },
   {
    "label": "US 10 ans",
-   "value": "5,04 %",
-   "change": "+2 pb",
-   "dir": "up"
+   "value": "5,00 %",
+   "change": "−0,4 pb",
+   "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "21,66",
-   "change": "+17,40 %",
+   "value": "23,25",
+   "change": "+7,34 %",
    "dir": "up"
   },
   {
    "label": "EUR/USD",
-   "value": "1,0820",
-   "change": "−0,06 %",
+   "value": "1,0861",
+   "change": "−0,09 %",
    "dir": "down"
   }
  ],
  "futures": [
   {
    "symbol": "NQ",
-   "price": "26 786",
-   "change": "−0,56 %",
-   "dir": "down",
-   "range": "26 622–27 120"
+   "price": "26 670,5",
+   "change": "+0,68 %",
+   "dir": "up",
+   "range": "26 412–26 700"
   },
   {
    "symbol": "ES",
-   "price": "7 279",
-   "change": "−0,35 %",
-   "dir": "down",
-   "range": "7 264–7 331"
+   "price": "7 253,25",
+   "change": "+0,30 %",
+   "dir": "up",
+   "range": "7 212–7 256"
   },
   {
    "symbol": "YM",
-   "price": "50 623",
-   "change": "−0,37 %",
-   "dir": "down",
-   "range": "50 569–50 902"
+   "price": "50 520",
+   "change": "+0,08 %",
+   "dir": "up",
+   "range": "50 370–50 542"
   }
  ],
  "stocks": [
   {
    "ticker": "GLE",
    "name": "Société Générale",
-   "price": "67,85 €",
-   "change": "−0,88 %",
-   "dir": "down",
+   "price": "69,80 €",
+   "change": "+2,87 %",
+   "dir": "up",
    "notes": []
   },
   {
    "ticker": "ORA",
    "name": "Orange",
-   "price": "15,15 €",
-   "change": "+1,20 %",
+   "price": "15,38 €",
+   "change": "+1,49 %",
    "dir": "up",
    "notes": []
   },
   {
    "ticker": "CS",
    "name": "AXA",
-   "price": "46,39 €",
-   "change": "+0,76 %",
+   "price": "47,15 €",
+   "change": "+1,64 %",
    "dir": "up",
    "notes": []
   },
   {
    "ticker": "TTE",
    "name": "TotalEnergies",
-   "price": "80,55 €",
-   "change": "−0,46 %",
-   "dir": "down",
-   "notes": []
+   "price": "81,05 €",
+   "change": "+0,62 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Titre dans le vert malgré une dégradation de recommandation (lundi)",
+     "url": "https://www.tradingview.com/news/boursier_com:8cb9724c6b858:0/"
+    }
+   ]
   },
   {
    "ticker": "ETL",
    "name": "Eutelsat",
-   "price": "1,69 €",
-   "change": "−2,06 %",
+   "price": "1,66 €",
+   "change": "−1,63 %",
    "dir": "down",
-   "notes": []
+   "notes": [
+    {
+     "text": "Lancement réussi du premier lot de 32 satellites OneWeb modernisés (Falcon 9, lundi)",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0XD:0/"
+    }
+   ]
   },
   {
    "ticker": "SEL",
-   "name": "Amundi Select Div. 30 (ETF)",
-   "price": "24,77 €",
-   "change": "+0,28 %",
+   "name": "Amundi ETF Select Div. 30",
+   "price": "24,88 €",
+   "change": "+0,42 %",
    "dir": "up",
    "notes": []
   },
   {
    "ticker": "SCR",
    "name": "SCOR",
-   "price": "35,98 €",
-   "change": "+1,01 %",
+   "price": "37,24 €",
+   "change": "+3,50 %",
    "dir": "up",
    "notes": []
   },
   {
    "ticker": "ENGI",
    "name": "Engie",
-   "price": "26,32 €",
-   "change": "+0,34 %",
+   "price": "26,51 €",
+   "change": "+0,72 %",
    "dir": "up",
    "notes": []
   },
   {
    "ticker": "BNP",
    "name": "BNP Paribas",
-   "price": "93,44 €",
-   "change": "−0,06 %",
-   "dir": "down",
+   "price": "94,24 €",
+   "change": "+0,86 %",
+   "dir": "up",
    "notes": []
   },
   {
    "ticker": "ALHPI",
    "name": "Hopium",
-   "price": "0,0022 €",
-   "change": "0,00 %",
-   "dir": "flat",
+   "price": "0,0023 €",
+   "change": "+4,55 %",
+   "dir": "up",
    "notes": [
     {
-     "text": "Cours quasi nul ; symbole toujours coté chez TradingView, statut à surveiller."
+     "text": "Cours quasi nul ; aucune news récente (dernier communiqué : plan de redressement modifié approuvé)"
     }
    ]
   }
  ],
- "stocks_footnote": "Dividendes/AG vérifiés le lundi : vérification non aboutie ce 07/12 (voir avertissements).",
+ "stocks_footnote": "Cours = clôture de lundi 07/12. Dividendes/AG vérifiés le lundi.",
  "trading": {
   "events_title": "Aucune 3★ aujourd'hui — 2★ :",
   "events": [
    {
-    "time": "17h00",
-    "name": "Anticipations d'inflation à 1 an (NY Fed)",
-    "detail": "précédent 3,9 %",
+    "time": "14h15",
+    "name": "ADP emploi hebdomadaire",
+    "detail": "précédent 21 000",
     "stars": 2,
-    "in_session": true
+    "in_session": false
+   },
+   {
+    "time": "14h30",
+    "name": "Balance commerciale (oct.)",
+    "detail": "consensus −119,3 Md$ / précédent −105 Md$",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "14h30",
+    "name": "Coûts unitaires du travail T3 (révisé)",
+    "detail": "consensus −1,5 % / précédent 1,9 %",
+    "stars": 2,
+    "in_session": false
    },
    {
     "time": "19h00",
-    "name": "Adjudication Treasury 3 ans",
+    "name": "Adjudication Treasury 10 ans",
     "detail": "",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "22h30",
+    "name": "Stocks de pétrole brut API",
+    "detail": "consensus +1,5 M / précédent −1,19 M",
     "stars": 2,
     "in_session": false
    }
   ],
   "countdowns": [
    {
-    "label": "FOMC (décision de taux)",
-    "date": "mer. 09/12 20h00",
-    "days": 2,
-    "note": "Hausse de 25 pb attendue (fourchette 4,00–4,25 %) ; certaines sources donnent le 10/12, à vérifier"
-   },
-   {
-    "label": "CPI",
-    "date": "jeu. 10/12 14h30",
-    "days": 3,
-    "note": "Consensus MoM −0,1 % / YoY 3,7 % ; core MoM 0,2 %"
-   },
-   {
     "label": "Rollover ES/NQ/YM",
     "date": "lun. 14/12",
-    "days": 7,
-    "note": "Bascule CME vers les contrats de mars (H7) ; expiration des Z6 ven. 18/12 à 15h30 Paris"
+    "days": 6,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
    },
    {
     "label": "NFP",
     "date": "hors fenêtre 31 j",
     "days": null
+   },
+   {
+    "label": "CPI",
+    "date": "jeu. 10/12 14h30",
+    "days": 2
+   },
+   {
+    "label": "FOMC",
+    "date": "mer. 09/12 20h00",
+    "days": 1
    }
   ],
   "orientation": [
    {
     "symbol": "NQ",
     "supertrend": "down",
-    "level": "27 298",
-    "flux": "down"
+    "level": "26 875",
+    "flux": "flat"
    },
    {
     "symbol": "ES",
     "supertrend": "down",
-    "level": "7 357",
-    "flux": "down"
+    "level": "7 292",
+    "flux": "flat"
    },
    {
     "symbol": "YM",
     "supertrend": "down",
-    "level": "51 001",
+    "level": "50 783",
     "flux": "down"
    }
   ]
@@ -226,18 +256,19 @@
    "title": "Éco US/FR",
    "items": [
     {
-     "text": "Wall Street vendredi : Nasdaq-100 −2,59 % (26 895), S&P 500 −1,47 % (7 297), Dow −0,77 % (50 761). Nvidia chute d'environ 8 % après une info Semafor sur un possible retard de son dépôt trimestriel ; le WSJ affirme qu'OpenAI rate son objectif de revenus (≈50 Md$ annualisés fin novembre).",
-     "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-     "source": "SiliconANGLE"
+     "text": "Wall Street lundi : Nasdaq-100 −1,64 % (26 454), S&P 500 −1,02 % (7 222,5), après la chute de vendredi (−2,59 % et −1,47 %). Dow Jones n/d. VIX 23,25.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
     },
     {
-     "text": "Emploi US novembre : −6 000 postes (attendu +90 000), chômage 4,0 %. La Fed est attendue en hausse de 25 pb cette semaine (4,00–4,25 %), avec deux hausses encore anticipées en 2027.",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027",
-     "source": "Reuters via Kitco"
+     "text": "Fed : une hausse de 25 pb est largement attendue mercredi (décision 20h00 Paris), malgré −6 000 emplois en novembre ; Trump réclame des baisses de taux. CPI jeudi 14h30.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
     },
     {
-     "text": "Ce matin : futures NQ −0,56 %, VIX 21,66 (+17 %), US 10 ans à 5,04 %. CAC 40 à 8 347 (−0,22 %) à la dernière cotation ; OAT 10 ans 4,54 % (−7 pb).",
-     "source": "TradingView"
+     "text": "Nvidia a retardé son dépôt trimestriel (faiblesses de contrôle comptable) et promet le rapport d'ici mercredi ; le ministre de la Justice dit n'avoir aucune preuve de conduite criminelle. Pression sur les valeurs IA.",
+     "url": "https://www.tradingview.com/news/invezz:63b76ca59b858:0/",
+     "source": "Invezz / TradingView"
     }
    ]
   },
@@ -245,19 +276,19 @@
    "id": "geo",
    "icon": "🌍",
    "title": "Géopolitique",
-   "items": []
+   "items": [
+    {
+     "text": "Moyen-Orient : le Brent gagne 1,8 % à 93,29 $ lundi sur de nouvelles craintes pour le transport maritime. Titre Al Jazeera du 7/12 : pétrolier touché à Ormuz, plus de 500 sites houthis ciblés au Yémen, F-16 américain abattu près d'Ormuz (titre seul, détails non lus).",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
+     "source": "Al Jazeera / Invezz"
+    }
+   ]
   },
   {
    "id": "pol",
    "icon": "🇫🇷",
    "title": "Politique FR",
-   "items": [
-    {
-     "text": "Budget 2027 : vote du budget de l'État au Sénat prévu le 09/12 (J−2) ; Sébastien Lecornu dit le 01/12 qu'il évoquera le 49.3 en Conseil des ministres pour une adoption avant Noël, en négociant d'abord avec le PS et le RN pour éviter une censure.",
-     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
-     "source": "LCP"
-    }
-   ]
+   "items": []
   },
   {
    "id": "mma",
@@ -265,23 +296,19 @@
    "title": "MMA",
    "items": [
     {
-     "text": "Samedi 05/12 : Mathieu « Lehto » Duclos bat Modestino Rodrigues par décision unanime (3 rounds), UFC Fight Night Riyad, ANB Arena.",
-     "url": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
-    },
-    {
      "text": "Prochains combats :",
      "sub": [
       {
-       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit par décision unanime, UFC 334, 14/11/2026)"
       },
       {
-       "text": "Saint-Denis : 07/02/2027 (J−62) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds) ; samedi 06/02 heure US"
+       "text": "Saint-Denis : 07/02/2027 (J−61) contre Quillan Salkilld — UFC Fight Night Sydney, main event (heure de Sydney)"
       },
       {
-       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, 05/12/2026)"
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues par décision unanime, UFC Arabie saoudite, 05/12/2026)"
       },
       {
-       "text": "Fiorot : non programmé (dernier combat : défaite contre Alexa Grasso, décision unanime, Noche UFC, 12/09/2026)"
+       "text": "Fiorot : non programmée (dernier combat : défaite contre Alexa Grasso par décision unanime, Noche UFC, 12/09/2026)"
       }
      ]
     }
@@ -293,43 +320,45 @@
    "title": "Science",
    "items": [
     {
-     "text": "Eutelsat annonçait (AFP, 03/12) le lancement de 32 satellites OneWeb « à partir de dimanche » 06/12 ; réussite du lancement à confirmer.",
-     "source": "AFP"
+     "text": "Premières images du télescope Nancy Grace Roman (NASA) présentées lundi : nébuleuse Carina, centre de la Voie lactée (plus de 300 millions d'étoiles, 10 milliards de pixels), Grand Nuage de Magellan ; champ de vue au moins 100 fois celui de Hubble.",
+     "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos",
+     "source": "Spaceflight Now"
+    },
+    {
+     "text": "SpaceX a lancé 32 satellites OneWeb pour Eutelsat (Falcon 9, Vandenberg), premier lot du renouvellement de la constellation ; 9e vol du booster.",
+     "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "source": "Spaceflight Now"
     }
    ]
   }
  ],
  "warnings": [
-  "Géopolitique : aucune source datée de moins de 36 h trouvée (derniers points disponibles du 02-03/12, écartés).",
-  "Dividendes/AG du lundi non vérifiés : recherches web sans extraits exploitables.",
-  "Date FOMC divergente : TradingView 09/12 20h00 Paris, d'autres sources 10/12.",
-  "Résultat Duclos issu d'un seul agrégateur (statsniper) ; nom de l'affiche contradictoire entre sources (Adesanya vs Kopylov / Magomedov).",
-  "Fiorot : aucune info récente vérifiée, valeur existante conservée.",
-  "Science : peu d'infos datées de moins de 48 h."
+  "Ukraine/Russie : aucune info de moins de 36 h confirmée (dernières sources du 5/12), rien affiché.",
+  "Politique FR : aucune info datée de moins de 36 h trouvée, rubrique vide.",
+  "Dow Jones (TVC:DJI) indisponible sur TradingView.",
+  "NFP (prochain vendredi 8/01/2027 probable) absent du calendrier TradingView sur 31 jours.",
+  "Géopolitique Iran : seul le titre du live Al Jazeera du 7/12 a pu être lu."
  ],
  "sources": [
   {
-   "name": "TradingView"
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
   },
   {
-   "name": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+   "name": "Invezz",
+   "url": "https://invezz.com/fr/"
   },
   {
-   "name": "Kitco / Reuters",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027"
+   "name": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/"
   },
   {
-   "name": "LCP",
-   "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
   },
   {
-   "name": "Statsniper",
-   "url": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
-  },
-  {
-   "name": "UFC.com",
-   "url": "https://www.ufc.com/athlete/ciryl-gane"
+   "name": "Cageside Press",
+   "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-matthieu-duclos-takes-decision-over-modestino-rodrigues/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
   "_doc": "Suivi des combats MMA. Mis à jour par la tâche quotidienne uniquement sur information datée et sourcée. Ne jamais remplacer un combat programmé par « non programmé » sans article annonçant son annulation.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "fighters": [
     {
       "name": "Ciryl Gane",
@@ -29,10 +29,10 @@
       "next": null,
       "last": {
         "date": "2026-12-05",
-        "text": "Victoire contre Modestino Rodrigues (décision unanime, 3 rounds), UFC Fight Night Riyad, ANB Arena"
+        "text": "Victoire contre Modestino Rodrigues (décision unanime, 3 rounds), UFC Fight Night Arabie saoudite (Riyad)"
       },
-      "notes": "Résultat issu d'un seul agrégateur ; nom de l'affiche contradictoire entre sources.",
-      "source": "https://statsniper.com/leagues/ufc/fight/matthieu-letho-duclos-vs-modestino-rodrigues/"
+      "notes": "Résultat confirmé par Cageside Press et Agent MMA (5/12/2026).",
+      "source": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-matthieu-duclos-takes-decision-over-modestino-rodrigues/"
     },
     {
       "name": "Manon Fiorot",
