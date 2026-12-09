@@ -1,6 +1,6 @@
 {
   "_doc": "Suivi des combats MMA. Mis à jour par la tâche quotidienne uniquement sur information datée et sourcée. Ne jamais remplacer un combat programmé par « non programmé » sans article annonçant son annulation.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "fighters": [
     {
       "name": "Ciryl Gane",

@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-09",
+ "date_label": "mer. 09/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Mon garçon, si tu veux vraiment quelque chose dans la vie, il faut travailler. Maintenant ferme-la, ils vont annoncer les numéros du Loto.",
+  "author": "Homer Simpson",
+  "work": "Les Simpson (VF)"
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,46 %",
+   "change": "+0,2 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,19 %",
+   "change": "−2,6 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "127,7 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "5,00 %",
+   "change": "−2,2 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "21,84",
+   "change": "−6,06 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0863",
+   "change": "−0,01 %",
+   "dir": "flat"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "26 440,5",
+   "change": "−1,02 %",
+   "dir": "down",
+   "range": "26 409–26 693"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 216,75",
+   "change": "−0,62 %",
+   "dir": "down",
+   "range": "7 213,5–7 253,5"
+  },
+  {
+   "symbol": "YM",
+   "price": "50 523",
+   "change": "−0,50 %",
+   "dir": "down",
+   "range": "50 496–50 712"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "67,89 €",
+   "change": "−2,74 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,47 €",
+   "change": "+0,59 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "47,57 €",
+   "change": "+0,89 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "80,46 €",
+   "change": "−0,73 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Accord de fourniture de GNL avec Marubeni : 900 000 t/an pendant 15 ans, avec Kumul Petroleum (Papouasie-Nouvelle-Guinée), annoncé le 08/12.",
+     "url": "https://www.tradingview.com/news/afp:811de0ae7cada:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,706 €",
+   "change": "+2,55 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Lancement réussi de 32 premiers satellites OneWeb modernisés (07/12).",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L6N47I0XD:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi ETF Select Div. 30",
+   "price": "23,25 €",
+   "change": "−6,53 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Baisse marquée ; cause non vérifiée (détachement de coupon possible)."
+    }
+   ]
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,88 €",
+   "change": "+1,72 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,19 €",
+   "change": "−1,21 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "93,88 €",
+   "change": "−0,38 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0021 €",
+   "change": "−8,70 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Cours inférieur à 0,003 €, très volatil ; pas de nouvelle récente."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events": [
+   {
+    "time": "16h00",
+    "name": "Existing Home Sales (nov.)",
+    "detail": "consensus 3,65 M / précédent 3,75 M",
+    "stars": 3,
+    "in_session": true
+   },
+   {
+    "time": "20h00",
+    "name": "FOMC : décision sur les taux",
+    "detail": "consensus 4,25 %",
+    "stars": 3,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "FOMC (décision)",
+    "date": "mer. 09/12 20h00",
+    "days": 0
+   },
+   {
+    "label": "CPI (nov.)",
+    "date": "jeu. 10/12 14h30",
+    "days": 1,
+    "note": "Consensus −0,1 % m/m, 3,7 % a/a ; core 0,2 % m/m"
+   },
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 14/12",
+    "days": 5,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 30
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "down",
+    "level": "26 763",
+    "flux": "down"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 266",
+    "flux": "down"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "50 419",
+    "flux": "down"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a clôturé en hausse hier : S&P 500 7 257,08 (+0,48 %), Nasdaq-100 26 691,38 (+0,90 %), Dow Jones n/d. Les futures reculent cette nuit (NQ −1,02 %).",
+     "source": "TradingView"
+    },
+    {
+     "text": "Fed : décision sur les taux ce soir à 20h00 Paris (consensus 4,25 %) ; CPI de novembre demain à 14h30. Les futures évoluaient peu hier, les investisseurs attendant la Fed.",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L8N47J0OG:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Nasdaq-100 : Hilton et Kimberly-Clark pourraient entrer dans l'indice et CoreWeave en sortir ; cinq responsables d'États américains demandent de reporter l'entrée d'Anthropic dans l'indice.",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L8N47J1KQ:0/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Iran : Al Jazeera titre le 08/12 « US unveils new sanctions against Iran, two tankers on fire in Hormuz » (titre seul, détails non lus).",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Présidentielle : Public Sénat titre le 08/12 sur un sondage Odoxa donnant David Lisnard à 53 % contre Marine Le Pen à 47 % au second tour (titre seul, chiffres non vérifiés dans l'article).",
+     "source": "Public Sénat"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "BSD : 07/02/2027 (J−60) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds), dimanche 7/02 heure de Sydney"
+      },
+      {
+       "text": "Lehto : non programmé (dernier combat : victoire par décision unanime contre Modestino Rodrigues, UFC Arabie saoudite, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmée (dernier combat : défaite par décision unanime contre Alexa Grasso, Noche UFC, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": [
+    {
+     "text": "Eutelsat a lancé 32 premiers satellites OneWeb modernisés pour renouveler sa constellation (07/12).",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L6N47I0XD:0/",
+     "source": "Reuters"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "Ukraine/Russie : aucune info datée de moins de 36 h trouvée.",
+  "Géopolitique, politique FR et science : peu de sources lisibles, rubriques réduites.",
+  "Dow Jones (TVC:DJI) indisponible : n/d."
+ ],
+ "sources": [
+  "TradingView",
+  "Reuters",
+  "AFP",
+  "Boursier.com",
+  "Al Jazeera",
+  "Public Sénat",
+  "UFC.com"
+ ]
+}
