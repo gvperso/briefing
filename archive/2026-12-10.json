@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-10",
+ "date_label": "jeu. 10/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Le gras, c'est la vie !",
+  "author": "Karadoc",
+  "work": "Kaamelott (Alexandre Astier)"
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,48 %",
+   "change": "+1 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,17 %",
+   "change": "−1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "130 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,94 %",
+   "change": "−2 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "20,72",
+   "change": "−5,13 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0884",
+   "change": "−0,08 %",
+   "dir": "down"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "26 587",
+   "change": "−1,11 %",
+   "dir": "down",
+   "range": "26 324–27 058"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 212",
+   "change": "−0,72 %",
+   "dir": "down",
+   "range": "7 169–7 302"
+  },
+  {
+   "symbol": "YM",
+   "price": "50 455",
+   "change": "−0,67 %",
+   "dir": "down",
+   "range": "50 229–50 958"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "68,55 €",
+   "change": "+0,97 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,50 €",
+   "change": "+0,19 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "47,54 €",
+   "change": "−0,06 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "80,89 €",
+   "change": "+0,53 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,74 €",
+   "change": "+1,99 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30 (ETF)",
+   "price": "23,27 €",
+   "change": "+0,09 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,90 €",
+   "change": "+0,05 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,23 €",
+   "change": "+0,15 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "94,79 €",
+   "change": "+0,97 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0021 €",
+   "change": "0,00 %",
+   "dir": "flat",
+   "notes": [
+    {
+     "text": "Cotation toujours active, cours inférieur à 1 centime."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events": [
+   {
+    "time": "14h30",
+    "name": "CPI US novembre (CPI et core, m/m et a/a)",
+    "detail": "Consensus : CPI m/m −0,1 % (préc. 0,4 %) · CPI a/a 3,7 % (préc. 3,7 %) · core m/m 0,2 % (préc. 0,3 %) · core a/a 2,9 % (préc. 2,6 %). Publié avant ta séance (15h35).",
+    "stars": 3,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 14/12",
+    "days": 4,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
+   },
+   {
+    "label": "CPI",
+    "date": "jeu. 10/12 14h30",
+    "days": 0
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 29
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null,
+    "note": "Dernière décision le 09/12 : hausse de 25 pb, fourchette 4,00–4,25 %"
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "down",
+    "level": "27 092",
+    "flux": "down"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 300",
+    "flux": "down"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "down",
+    "level": "50 979",
+    "flux": "down"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Fed : hausse de 25 pb à 4,00–4,25 % hier (14h00 ET), vote 12–0, sous la présidence de Kevin Warsh. Deuxième hausse de l'année après septembre ; l'inflation reste « tenace » et au-dessus de 2 %. Projections et conférence de presse : n/d.",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+     "source": "Fox Business"
+    },
+    {
+     "text": "Wall Street hier (cours TradingView) : S&P 500 7 258 (+0,01 %), Nasdaq-100 26 852 (+0,60 %). Cette nuit, les futures reculent : NQ −1,11 %, ES −0,72 %, YM −0,67 %."
+    },
+    {
+     "text": "Aujourd'hui 14h30 : CPI US de novembre (consensus a/a 3,7 %, core a/a 2,9 % contre 2,6 % en octobre), avant l'ouverture de ta séance."
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": []
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": []
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "BSD : 07/02/2027 (J−59) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds), dimanche 7/02 heure de Sydney",
+       "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+      },
+      {
+       "text": "Lehto : non programmé (dernier combat : victoire par décision unanime contre Modestino Rodrigues, UFC Arabie saoudite, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmée (dernier combat : défaite par décision unanime contre Alexa Grasso, Noche UFC, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Géopolitique, Politique FR et Science : aucune info datée de moins de 36 h vérifiée (recherches web peu exploitables) — rubriques à « RAS » par prudence, pas par absence d'actualité.",
+  "Fed : projections, réaction détaillée des marchés et chiffres d'inflation n/d. Dow Jones (TVC:DJI) indisponible.",
+  "Aucune news de moins de 36 h exploitable sur les titres suivis (titres seuls, sans détail)."
+ ],
+ "sources": [
+  {
+   "name": "TradingView"
+  },
+  {
+   "name": "Fox Business",
+   "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+  }
+ ]
+}
