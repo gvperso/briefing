@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-11",
+ "date_label": "ven. 11/12/2026",
+ "generated_at": "généré à 6h19",
+ "quote": {
+  "text": "C'est pas parce qu'ils sont nombreux à avoir tort qu'ils ont raison.",
+  "author": "Coluche",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,46 %",
+   "change": "−1,5 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,14 %",
+   "change": "−3,1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "132 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,89 %",
+   "change": "−2,4 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "26,22",
+   "change": "+26,54 %",
+   "dir": "up"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0774",
+   "change": "+0,10 %",
+   "dir": "up"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "25 833",
+   "change": "−0,70 %",
+   "dir": "down",
+   "range": "25 725–26 012"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 029",
+   "change": "−0,34 %",
+   "dir": "down",
+   "range": "7 016–7 057"
+  },
+  {
+   "symbol": "YM",
+   "price": "49 071",
+   "change": "−0,23 %",
+   "dir": "down",
+   "range": "49 017–49 220"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "67,31 €",
+   "change": "−1,81 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,58 €",
+   "change": "+0,52 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "46,90 €",
+   "change": "−1,35 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "79,77 €",
+   "change": "−1,38 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,69 €",
+   "change": "−2,99 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30 (ETF)",
+   "price": "22,90 €",
+   "change": "−1,59 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,36 €",
+   "change": "−1,42 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "26,17 €",
+   "change": "−0,23 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "92,97 €",
+   "change": "−1,92 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0021 €",
+   "change": "0,00 %",
+   "dir": "flat",
+   "notes": [
+    {
+     "text": "Cote toujours (0,0021 €), cours inchangé."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Cours de la dernière séance Euronext (10/12). Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+  "events": [
+   {
+    "time": "20h00",
+    "name": "Baker Hughes – nombre de forages gaziers",
+    "detail": "précédent 127",
+    "stars": 2,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 14/12",
+    "days": 3,
+    "hot": true,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 28
+   },
+   {
+    "label": "CPI",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null,
+    "note": "Fed : hausse de 25 pb le 09/12"
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "down",
+    "level": "26 340",
+    "flux": "down"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "down",
+    "level": "7 119",
+    "flux": "down"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "down",
+    "level": "49 548",
+    "flux": "down"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street s'effondre jeudi : S&P 500 −2,91 % à 7 046,57 (−9,9 % sous son record), Nasdaq Composite −3,03 % à 23 334, Dow Jones −3,13 % à 49 149. Moteurs : anticipations de nouvelles hausses de taux après la hausse de 25 pb de la Fed mercredi (≈ 4,1 %, deux autres hausses vues en 2027), doutes sur le financement de l'IA (Nvidia −5,5 %), Bitcoin repassé sous 50 000 $.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+     "source": "Motley Fool"
+    },
+    {
+     "text": "CPI novembre (10/12) : −0,1 % sur un mois (consensus −0,1 %), 3,7 % sur un an (inchangé) ; core +0,2 % m/m, 2,9 % a/a, conformes aux attentes.",
+     "source": "TradingView"
+    },
+    {
+     "text": "Paris : banques parmi les plus touchées (BNP −1,92 %, SocGen −1,81 %) ; OAT 10 ans à 4,46 % (−1,5 pb), écart OAT-Bund 132 pb. VIX à 26,2 (+26,5 %). Futures NQ −0,7 % ce matin.",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Iran : nouvelles sanctions américaines annoncées par Bessent (réseau maritime transportant du pétrole iranien) ; Trump réitère sa menace de frapper « Pickaxe Mountain » ; un missile houthi a endommagé une tour à Riyad (13 blessés). Pétrole WTI ≈ 81,9 $ jeudi (info du 09/12).",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Budget 2027 : la CMP a échoué mercredi soir (aucun accord députés-sénateurs). Nouvelle lecture à l'Assemblée dès ce vendredi 11/12 à 9h ; Sébastien Lecornu devrait recourir au 49.3 sur la partie recettes du PLF, avec deux motions de censure visant le PLFSS que le RN dit ne pas vouloir voter.",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee",
+     "source": "Public Sénat"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "BSD : 07/02/2027 (J−58) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds), heure de Sydney"
+      },
+      {
+       "text": "Lehto Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, UFC Arabie saoudite, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmée (dernier combat : défaite contre Alexa Grasso, décision unanime, Noche UFC, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": [
+    {
+     "text": "IA : Nscale (soutenu par Nvidia) a suspendu faute de financement un chantier de centre de données en Virginie-Occidentale prévu pour Anthropic, alimentant les doutes sur le financement des infrastructures IA.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+     "source": "Motley Fool"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "Clôture du CAC 40 du 10/12 : n/d (non trouvée)",
+  "Ukraine/Russie : aucune info datée de moins de 36 h trouvée",
+  "Science : un seul fait < 48 h vérifié (IA/spatial/robotique peu couverts)",
+  "MMA : aucune nouveauté confirmée ; mma.json inchangé"
+ ],
+ "sources": [
+  "TradingView",
+  {
+   "name": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+  },
+  {
+   "name": "Public Sénat",
+   "url": "https://www.publicsenat.fr"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com"
+  }
+ ]
+}
