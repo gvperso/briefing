@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-14",
+ "date_label": "lun. 14/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Ceux qui ne savent rien en savent toujours autant que ceux qui n'en savent pas plus qu'eux.",
+  "author": "Pierre Dac",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,42 %",
+   "change": "−4,5 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,12 %",
+   "change": "−1,9 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "129 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,90 %",
+   "change": "+0,2 pb",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "23,24",
+   "change": "−11,37 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0786",
+   "change": "+0,03 %",
+   "dir": "up"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "26 411",
+   "change": "+0,33 %",
+   "dir": "up",
+   "range": "26 329–26 537"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 108",
+   "change": "+0,55 %",
+   "dir": "up",
+   "range": "7 090–7 122"
+  },
+  {
+   "symbol": "YM",
+   "price": "49 292",
+   "change": "+0,53 %",
+   "dir": "up",
+   "range": "49 154–49 346"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "66,00 €",
+   "change": "−1,95 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "15,83 €",
+   "change": "+1,61 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "46,34 €",
+   "change": "−1,19 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "76,13 €",
+   "change": "−4,56 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Pétrole en chute de plus de 5 % vendredi 11/12 (IA, Israël) : pèse sur le titre.",
+     "url": "https://www.lalibre.be/economie/conjoncture/2026/12/11/le-petrole-perd-plus-de-5-plombe-par-lia-et-les-changements-politiques-en-israel-VZHR7LOCQNEPXBLSWEK3GR3WDI/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,70 €",
+   "change": "+0,80 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30 (ETF)",
+   "price": "22,61 €",
+   "change": "−1,29 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "36,96 €",
+   "change": "−1,07 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "25,94 €",
+   "change": "−0,88 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "91,50 €",
+   "change": "−1,58 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0027 €",
+   "change": "+28,57 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Titre toujours coté ; cours très faible, forte volatilité."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG non vérifiés ce lundi (recherches web non concluantes).",
+ "trading": {
+  "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+  "events": [
+   {
+    "time": "17h30",
+    "name": "Adjudications bons du Trésor US 3 et 6 mois",
+    "detail": "taux d'adjudication / bid-to-cover à confirmer",
+    "stars": 2,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 14/12",
+    "days": 0,
+    "hot": true,
+    "note": "Expiration des Z6 ven. 18/12 à 15h30 Paris"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 25
+   },
+   {
+    "label": "CPI",
+    "date": "mer. 13/01 14h30",
+    "days": 30
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "up",
+    "level": "26 035",
+    "flux": "flat"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "up",
+    "level": "7 044",
+    "flux": "flat"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "48 940",
+    "flux": "flat"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Clôtures de vendredi 11/12 : S&P 500 7 066 (+0,28 %), Nasdaq-100 26 313 (+1,28 %), Dow Jones 48 999 (−0,32 %) ; VIX −11 % à 23,24.",
+     "source": "TradingView"
+    },
+    {
+     "text": "Fed : hausse de 25 pb mercredi 9/12, avec deux nouvelles hausses envisagées en 2027 ; les craintes de taux restent au cœur du marché.",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-wall-street-dechante-la-fed-envisage-deux-nouvelles-hausses-de-taux-en-2027.html",
+     "source": "Option Finance"
+    },
+    {
+     "text": "Anthropic rejoindra le Nasdaq-100 le 21 décembre (annonce Reuters) ; cinq États américains demandaient de reporter cette entrée.",
+     "source": "Reuters via TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": []
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Budget de la Sécu 2027 : Lecornu a déclenché un 49.3 ; les premières motions de censure déposées par la gauche ont été rejetées (vendredi 11/12), le RN ne les ayant pas votées.",
+     "url": "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale",
+     "source": "Public Sénat"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "Saint-Denis : 07/02/2027 (J−55) contre Quillan Salkilld — UFC Fight Night Sydney (main event)",
+       "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+      },
+      {
+       "text": "Duclos : non programmé (dernier combat : victoire par décision unanime contre Modestino Rodrigues, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmée (dernier combat : défaite par décision unanime contre Alexa Grasso, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Géopolitique et Science : aucune information datée de moins de 24-48 h trouvée de façon fiable (recherches web non datées) ; rubriques laissées vides.",
+  "Éco : peu de news datées du week-end ; les chiffres de clôture sont ceux de vendredi."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com"
+  },
+  "Option Finance",
+  "Public Sénat",
+  "La Libre",
+  "UFC.com"
+ ]
+}
