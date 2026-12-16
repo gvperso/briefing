@@ -1,87 +1,87 @@
 {
- "date": "2026-12-15",
- "date_label": "mar. 15/12/2026",
- "generated_at": "généré à 6h30",
+ "date": "2026-12-16",
+ "date_label": "mer. 16/12/2026",
+ "generated_at": "généré à 6h20",
  "quote": {
-  "text": "Le voisin est un animal nuisible assez proche de l'homme.",
-  "author": "Pierre Desproges",
-  "work": ""
+  "text": "Non mais t'as déjà vu ça ? En pleine paix ! Il chante et puis crac, un bourre-pif !",
+  "author": "Michel Audiard",
+  "work": "Les Tontons flingueurs (1963)"
  },
  "markets": [
   {
    "label": "OAT 10 ans",
    "value": "4,41 %",
-   "change": "−1,1 pb",
-   "dir": "down"
+   "change": "+0,4 pb",
+   "dir": "up"
   },
   {
    "label": "Bund 10 ans",
-   "value": "3,09 %",
-   "change": "−3,1 pb",
-   "dir": "down"
+   "value": "3,11 %",
+   "change": "+1,3 pb",
+   "dir": "up"
   },
   {
    "label": "Écart OAT-Bund",
-   "value": "131 pb",
+   "value": "130,6 pb",
    "change": "",
    "dir": "flat"
   },
   {
    "label": "US 10 ans",
-   "value": "4,86 %",
-   "change": "+1,6 pb",
+   "value": "4,85 %",
+   "change": "+1,2 pb",
    "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "24,60",
-   "change": "+5,85 %",
+   "value": "25,39",
+   "change": "+3,21 %",
    "dir": "up"
   },
   {
    "label": "EUR/USD",
-   "value": "1,0735",
-   "change": "−0,07 %",
+   "value": "1,0742",
+   "change": "−0,19 %",
    "dir": "down"
   }
  ],
  "futures": [
   {
    "symbol": "NQ",
-   "price": "26 464",
-   "change": "+1,83 %",
+   "price": "26 328",
+   "change": "+1,20 %",
    "dir": "up",
-   "range": "26 247–26 475"
+   "range": "25 812–26 349"
   },
   {
    "symbol": "ES",
-   "price": "7 115",
-   "change": "+1,76 %",
+   "price": "7 005,5",
+   "change": "+0,66 %",
    "dir": "up",
-   "range": "7 059–7 117"
+   "range": "6 922–7 010"
   },
   {
    "symbol": "YM",
-   "price": "49 325",
-   "change": "+1,58 %",
+   "price": "48 245",
+   "change": "+0,21 %",
    "dir": "up",
-   "range": "48 966–49 329"
+   "range": "47 892–48 301"
   }
  ],
  "stocks": [
   {
    "ticker": "GLE",
    "name": "Société Générale",
-   "price": "65,96 €",
-   "change": "−0,06 %",
+   "price": "64,29 €",
+   "change": "−2,53 %",
    "dir": "down",
    "notes": [
     {
-     "text": "Déjà 18 % du rachat d'actions exceptionnel effectué (14/12).",
+     "text": "Rachat d'actions exceptionnel : déjà 18 % réalisé (Boursier.com, 14/12)",
      "url": "https://www.tradingview.com/news/boursier_com:aba587801b858:0/"
     },
     {
-     "text": "Suppressions de postes en France envisagées dans une refonte des systèmes informatiques (14/12).",
+     "text": "Suppressions de postes en France dans une refonte des systèmes informatiques (Boursier.com, 14/12)",
      "url": "https://www.tradingview.com/news/boursier_com:e89c0e7c5b858:0/"
     }
    ]
@@ -89,12 +89,16 @@
   {
    "ticker": "ORA",
    "name": "Orange",
-   "price": "16,20 €",
-   "change": "+2,37 %",
+   "price": "16,43 €",
+   "change": "+1,39 %",
    "dir": "up",
    "notes": [
     {
-     "text": "Extinction définitive du réseau 2G ce mardi (AFP).",
+     "text": "Cyberattaque confirmée sur la filiale Globecast (AFP, 15/12)",
+     "url": "https://www.tradingview.com/news/afp:01f6233c07ced:0/"
+    },
+    {
+     "text": "Extinction définitive du réseau 2G mardi 15/12 (AFP)",
      "url": "https://www.tradingview.com/news/afp:0f86bc2632b70:0/"
     }
    ]
@@ -102,101 +106,84 @@
   {
    "ticker": "CS",
    "name": "AXA",
-   "price": "46,38 €",
-   "change": "+0,09 %",
-   "dir": "up",
+   "price": "46,01 €",
+   "change": "−0,80 %",
+   "dir": "down",
    "notes": []
   },
   {
    "ticker": "TTE",
    "name": "TotalEnergies",
-   "price": "76,00 €",
-   "change": "−0,17 %",
+   "price": "73,91 €",
+   "change": "−2,75 %",
    "dir": "down",
    "notes": [
     {
-     "text": "Porte sa participation dans Casa dos Ventos (éolien, Brésil) de 34 % à 49 % (14/12).",
-     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_FWN47P06D:0/"
-    },
-    {
-     "text": "Cède des actifs pétroliers au Congo (AFP, 14/12).",
-     "url": "https://www.tradingview.com/news/afp:c7ef36683d189:0/"
+     "text": "Projet Papua LNG : feu vert attendu jeudi 17/12 selon le Premier ministre de Papouasie-Nouvelle-Guinée (Reuters, 15/12)",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47Q0OG:0/"
     }
    ]
   },
   {
    "ticker": "ETL",
    "name": "Eutelsat",
-   "price": "1,601 €",
-   "change": "−5,91 %",
-   "dir": "down",
-   "notes": [
-    {
-     "text": "Plus bas du jour à la clôture ; aucune news datée de moins de 36 h."
-    }
-   ]
+   "price": "1,63 €",
+   "change": "+1,81 %",
+   "dir": "up",
+   "notes": []
   },
   {
    "ticker": "SEL",
-   "name": "Amundi Select Div. 30 (ETF)",
-   "price": "22,645 €",
-   "change": "+0,18 %",
-   "dir": "up",
+   "name": "ETF Amundi Select Div. 30",
+   "price": "22,39 €",
+   "change": "−1,13 %",
+   "dir": "down",
    "notes": []
   },
   {
    "ticker": "SCR",
    "name": "SCOR",
-   "price": "36,92 €",
-   "change": "−0,11 %",
-   "dir": "down",
+   "price": "37,46 €",
+   "change": "+1,46 %",
+   "dir": "up",
    "notes": []
   },
   {
    "ticker": "ENGI",
    "name": "Engie",
-   "price": "26,21 €",
-   "change": "+1,04 %",
-   "dir": "up",
-   "notes": [
-    {
-     "text": "Cède 30 % de Storengy France à la Caisse des dépôts (valorisation 4,9 Md€) (14/12).",
-     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_FWN47P03H:0/"
-    },
-    {
-     "text": "Négociations dans l'impasse en Belgique après la démission du gouvernement (14/12).",
-     "url": "https://www.tradingview.com/news/boursier_com:5bb2ae25bb858:0/"
-    }
-   ]
+   "price": "26,22 €",
+   "change": "+0,04 %",
+   "dir": "flat",
+   "notes": []
   },
   {
    "ticker": "BNP",
    "name": "BNP Paribas",
-   "price": "91,75 €",
-   "change": "+0,27 %",
-   "dir": "up",
+   "price": "90,14 €",
+   "change": "−1,75 %",
+   "dir": "down",
    "notes": []
   },
   {
    "ticker": "ALHPI",
    "name": "Hopium",
    "price": "0,0024 €",
-   "change": "−11,11 %",
-   "dir": "down",
+   "change": "0,00 %",
+   "dir": "flat",
    "notes": [
     {
-     "text": "Cours quasi nul (0,0024 €), très volatil ; titre toujours coté."
+     "text": "Cours symbolique, variation nulle : titre quasi illiquide, statut à vérifier (suspension éventuelle)"
     }
    ]
   }
  ],
- "stocks_footnote": "Cours = clôture du lundi 14/12. Dividendes/AG vérifiés le lundi.",
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi. Cours = clôture Euronext du 15/12.",
  "trading": {
   "events": [
    {
     "time": "14h30",
-    "name": "PPI (prix à la production) m/m, novembre",
-    "detail": "consensus −0,2 % / précédent +0,3 %",
+    "name": "Ventes au détail US (nov., m/m)",
+    "detail": "consensus n/d / précédent +0,2 %",
     "stars": 3,
     "in_session": false
    }
@@ -204,26 +191,20 @@
   "countdowns": [
    {
     "label": "Expiration contrats Z6 (ES/NQ/YM)",
-    "date": "ven. 18/12",
-    "days": 3,
+    "date": "ven. 18/12 15h30",
+    "days": 2,
     "hot": true,
-    "note": "Arrêt des Z6 à 15h30 Paris ; roll vers H7 fait le 14/12"
-   },
-   {
-    "label": "Anthropic entre au Nasdaq-100",
-    "date": "lun. 21/12",
-    "days": 6,
-    "note": "Entrée annoncée par Reuters (12/12)"
+    "note": "Roll du lun. 14/12 passé ; arrêt des Z6 à 9h30 ET = 15h30 Paris (→ H7)"
    },
    {
     "label": "NFP",
     "date": "ven. 08/01 14h30",
-    "days": 24
+    "days": 23
    },
    {
     "label": "CPI",
     "date": "mer. 13/01 14h30",
-    "days": 29
+    "days": 28
    },
    {
     "label": "FOMC",
@@ -235,20 +216,20 @@
    {
     "symbol": "NQ",
     "supertrend": "down",
-    "level": "26 553",
-    "flux": "up"
+    "level": "26 389",
+    "flux": "flat"
    },
    {
     "symbol": "ES",
-    "supertrend": "up",
-    "level": "7 025",
-    "flux": "flat"
+    "supertrend": "down",
+    "level": "7 034",
+    "flux": "down"
    },
    {
     "symbol": "YM",
-    "supertrend": "up",
-    "level": "48 850",
-    "flux": "flat"
+    "supertrend": "down",
+    "level": "48 544",
+    "flux": "down"
    }
   ]
  },
@@ -259,17 +240,18 @@
    "title": "Éco US/FR",
    "items": [
     {
-     "text": "Wall Street a fini en baisse lundi : S&P 500 −1,15 % à 6 984,58, Nasdaq 100 −1,37 % à 25 951,63, Dow Jones −1,01 % à 48 504,86 ; le secteur de l'IA vacille après des pertes.",
-     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47P14L:0/",
-     "source": "Reuters / TradingView"
-    },
-    {
-     "text": "Rebond marqué des futures ce matin (NQ +1,83 %, ES +1,76 %, YM +1,58 %), VIX à 24,60 ; motif du rebond non confirmé.",
+     "text": "Wall Street a clôturé en baisse le 15/12 : S&P 500 −1,30 % (6 893), Dow Jones −1,62 % (47 719), Nasdaq 100 −0,86 % (25 728). Les contrats à terme rebondissent ce matin (NQ +1,20 %).",
      "source": "TradingView"
     },
     {
-     "text": "Taux : OAT 10 ans 4,41 % (−1,1 pb), Bund 3,09 % (−3,1 pb), écart 131 pb ; US 10 ans 4,86 % (+1,6 pb). PPI US à 14h30 puis ventes au détail demain.",
-     "source": "TradingView"
+     "text": "Les résultats d'Oracle ont relancé le thème de l'IA avant l'ouverture américaine du 15/12 (titres Reuters).",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47Q1AW:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Anthropic rejoindra le Nasdaq 100 le 21/12 (annonce du 12/12) : à surveiller pour les flux de rebalancement.",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L8N47N01E:0/",
+     "source": "Reuters"
     }
    ]
   },
@@ -285,12 +267,8 @@
    "title": "Politique FR",
    "items": [
     {
-     "text": "Budget 2027 : lundi 14/12, quatre motions de censure de gauche sur les recettes (PLFSS et PLF), nouveaux 49.3 ; nouvelles motions mercredi 16 et vendredi 18 ; si elles sont rejetées, adoption définitive puis saisine du Conseil constitutionnel, promulgation visée avant le 31/12 (calendrier conditionnel).",
-     "url": "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence",
-     "source": "LCP"
-    },
-    {
-     "text": "Présidentielle 2027 : 67 % des adhérents écologistes approuvent l'accord de coalition avec LFI (Public Sénat, 13/12).",
+     "text": "Budget 2027 : nouvelle lecture du PLFSS au Sénat mercredi 17/12 ; objectif du gouvernement d'une adoption définitive les 18 ou 19/12 par 49.3, si aucune censure n'aboutit (calendrier publié le 08/12).",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement",
      "source": "Public Sénat"
     }
    ]
@@ -301,20 +279,22 @@
    "title": "MMA",
    "items": [
     {
+     "text": "Aucune nouveauté confirmée de moins de 48 h."
+    },
+    {
      "text": "Prochains combats :",
      "sub": [
       {
-       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11)"
       },
       {
-       "text": "Saint-Denis : 07/02/2027 (J−54) contre Quillan Salkilld — UFC Fight Night Sydney (main event)",
-       "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+       "text": "Saint-Denis : 07/02/2027 (J−53) contre Quillan Salkilld — UFC Fight Night Sydney, main event (dim. 7/02 heure de Sydney ; sam. 6/02 heure US)"
       },
       {
-       "text": "Duclos : non programmé (dernier combat : victoire par décision unanime contre Modestino Rodrigues, 05/12/2026)"
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, 05/12)"
       },
       {
-       "text": "Fiorot : non programmée (dernier combat : défaite par décision unanime contre Alexa Grasso, 12/09/2026)"
+       "text": "Fiorot : non programmée (dernier combat : défaite contre Alexa Grasso, décision unanime, 12/09)"
       }
      ]
     }
@@ -328,25 +308,29 @@
   }
  ],
  "warnings": [
-  "Géopolitique et Science : aucune source datée de moins de 36 h n'a pu être lue (sites refusés ou articles anciens), rubriques laissées vides.",
-  "Cause du rebond des futures ce matin non confirmée ; clôtures de Wall Street issues de TradingView."
+  "Géopolitique (Ukraine, Moyen-Orient) : aucune source datée de moins de 36 h trouvée, rubrique vide.",
+  "Politique FR : issue des motions de censure du 14/12 non vérifiée.",
+  "Science : aucun fait daté de moins de 48 h confirmé.",
+  "Consensus des ventes au détail US indisponible (n/d)."
  ],
  "sources": [
   {
    "name": "TradingView",
    "url": "https://www.tradingview.com"
   },
-  "Reuters",
-  "AFP",
-  "Boursier.com",
   {
-   "name": "LCP",
-   "url": "https://lcp.fr"
+   "name": "Reuters",
+   "url": "https://www.reuters.com"
   },
-  "Public Sénat",
   {
-   "name": "UFC.com",
-   "url": "https://www.ufc.com"
+   "name": "AFP"
+  },
+  {
+   "name": "Boursier.com"
+  },
+  {
+   "name": "Public Sénat",
+   "url": "https://www.publicsenat.fr"
   }
  ]
 }
