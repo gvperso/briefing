@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-17",
+ "date_label": "jeu. 17/12/2026",
+ "generated_at": "généré à 6h20",
+ "quote": {
+  "text": "Ils ont pas de bol, quand même ! Mettre au point un truc pareil et tomber sur des cerveaux comme nous !",
+  "author": "Perceval",
+  "work": "Kaamelott (Alexandre Astier)"
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,47 %",
+   "change": "+6 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,11 %",
+   "change": "+0,2 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "136 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,93 %",
+   "change": "+3 pb",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "23,76",
+   "change": "−6,42 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0678",
+   "change": "+0,10 %",
+   "dir": "up"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "26 764",
+   "change": "+0,92 %",
+   "dir": "up",
+   "range": "26 501–26 827"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 066,5",
+   "change": "+0,48 %",
+   "dir": "up",
+   "range": "7 029–7 078"
+  },
+  {
+   "symbol": "YM",
+   "price": "48 375",
+   "change": "+0,12 %",
+   "dir": "up",
+   "range": "48 283–48 543"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "63,68 €",
+   "change": "−0,95 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "16,58 €",
+   "change": "+0,91 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "45,96 €",
+   "change": "−0,11 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "73,80 €",
+   "change": "−0,15 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,60 €",
+   "change": "−1,84 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30",
+   "price": "22,25 €",
+   "change": "−0,63 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,68 €",
+   "change": "+0,59 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "25,82 €",
+   "change": "−1,53 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "89,34 €",
+   "change": "−0,89 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0024 €",
+   "change": "0,00 %",
+   "dir": "flat",
+   "notes": [
+    {
+     "text": "Cours inférieur à 0,01 € : titre toujours coté mais quasi inactif."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi. Cours = dernière clôture/séance Euronext.",
+ "trading": {
+  "events": [
+   {
+    "time": "14h30",
+    "name": "Housing Starts et Building Permits (nov.)",
+    "detail": "mises en chantier : consensus 1,254 M / précédent 1,309 M ; permis : 1,310 M / 1,295 M",
+    "stars": 3,
+    "in_session": false
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Expiration contrats Z6 (ES/NQ/YM)",
+    "date": "ven. 18/12 15h30",
+    "days": 1,
+    "hot": true,
+    "note": "Roll passé (lun. 14/12) : volumes sur H7 ; arrêt des Z6 à 9h30 ET = 15h30 Paris"
+   },
+   {
+    "label": "Clôture anticipée Wall Street",
+    "date": "jeu. 24/12 19h00",
+    "days": 7,
+    "hot": true,
+    "note": "NYSE ferme à 13h00 ET ; liquidité réduite"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 22
+   },
+   {
+    "label": "CPI",
+    "date": "mer. 13/01 14h30",
+    "days": 27
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "up",
+    "level": "26 354",
+    "flux": "up"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "up",
+    "level": "7 001",
+    "flux": "up"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "down",
+    "level": "48 475",
+    "flux": "flat"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a rebondi hier : S&P 500 +1,17 % à 6 974, Nasdaq-100 +2,04 % à 26 253, Dow +0,42 % à 47 921. Les résultats d'Oracle ont relancé le thème de l'IA.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q1AW:0/",
+     "source": "Reuters / TradingView"
+    },
+    {
+     "text": "Ce matin les futures prolongent : NQ +0,92 %, ES +0,48 %, YM +0,12 % ; VIX −6,4 % à 23,76. Housing Starts et permis de construire à 14h30.",
+     "source": "TradingView"
+    },
+    {
+     "text": "Taux : OAT 10 ans à 4,47 % (+6 pb), Bund 3,11 %, écart OAT-Bund 136 pb ; US 10 ans 4,93 % (+3 pb).",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": []
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Budget 2027 : selon le calendrier publié le 8/12, nouvelle lecture du PLFSS au Sénat prévue aujourd'hui 17/12 ; fin des travaux espérée les 18-19/12, texte final adopté via 49.3 si aucune motion de censure n'aboutit.",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement",
+     "source": "Public Sénat"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire par décision unanime contre Josh Hokit, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "Saint-Denis : 07/02/2027 (J−52) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds)"
+      },
+      {
+       "text": "Duclos : non programmé (dernier combat : victoire par décision unanime contre Modestino Rodrigues, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmé (dernier combat : défaite par décision unanime contre Alexa Grasso, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": [
+    {
+     "text": "Robotique : le humanoïde DR02 (annoncé le 16/12) court à 4 m/s, porte 22 lb (≈10 kg), fonctionne de −20 °C à 55 °C, indice IP66.",
+     "url": "https://interestingengineering.com/ai-robotics",
+     "source": "Interesting Engineering"
+    },
+    {
+     "text": "Anthropic et Arm étendent un standard matériel pour agents IA pilotant des robots industriels (17/12).",
+     "url": "https://interestingengineering.com/ai-robotics",
+     "source": "Interesting Engineering"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "Géopolitique : aucune source datée de moins de 36 h trouvée (dernières infos 14/12), rubrique laissée vide.",
+  "Clôture du CAC 40 et news par titre (actions) non collectées ce matin.",
+  "Politique FR : résultat des motions de censure des 11/14 décembre non vérifié.",
+  "Résumé du dernier FOMC non vérifié ; prochaine réunion hors fenêtre de 31 jours."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
+  },
+  {
+   "name": "Public Sénat",
+   "url": "https://www.publicsenat.fr/"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com/"
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics"
+  }
+ ]
+}
