@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-18",
+ "date_label": "ven. 18/12/2026",
+ "generated_at": "généré à 6h25",
+ "quote": {
+  "text": "L'horreur est humaine.",
+  "author": "Coluche",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,53 %",
+   "change": "+6 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,18 %",
+   "change": "+8 pb",
+   "dir": "up"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "134 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,98 %",
+   "change": "−1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "20,37",
+   "change": "−14,27 %",
+   "dir": "down"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0731",
+   "change": "+0,05 %",
+   "dir": "up"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "27 435",
+   "change": "−0,84 %",
+   "dir": "down",
+   "range": "27 371–27 547"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 235",
+   "change": "−0,35 %",
+   "dir": "down",
+   "range": "7 218–7 251"
+  },
+  {
+   "symbol": "YM",
+   "price": "49 353",
+   "change": "−0,03 %",
+   "dir": "down",
+   "range": "49 224–49 412"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "65,83 €",
+   "change": "+3,38 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Syndicats : 700 suppressions de postes prévues dans l'informatique, dont 229 en France (AFP)",
+     "url": "https://www.tradingview.com/news/afp:44ddf4d94e94f:0/"
+    },
+    {
+     "text": "BoursoBank atteint 10 millions de clients (AFP)",
+     "url": "https://www.tradingview.com/news/afp:e15870073c937:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "16,71 €",
+   "change": "+0,81 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "46,39 €",
+   "change": "+0,94 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "75,31 €",
+   "change": "+2,05 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Feu vert avec ExxonMobil et Santos à Papua LNG : investissement de 14 Md$ (Reuters)",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47S170:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,66 €",
+   "change": "+3,97 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "ETF Amundi Select Div. 30",
+   "price": "22,46 €",
+   "change": "+0,92 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "37,42 €",
+   "change": "−0,69 %",
+   "dir": "down",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "25,78 €",
+   "change": "−0,15 %",
+   "dir": "down",
+   "notes": [
+    {
+     "text": "Renforce sa position dans l'éolien en mer en Europe, développement en Pologne (AFP)",
+     "url": "https://www.tradingview.com/news/afp:92bce665460a7:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "90,92 €",
+   "change": "+1,77 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0024 €",
+   "change": "0,00 %",
+   "dir": "flat",
+   "notes": [
+    {
+     "text": "Cotation toujours active ; aucune news de moins de 36 h"
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Dividendes/AG vérifiés le lundi.",
+ "trading": {
+  "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+  "events": [
+   {
+    "time": "14h30",
+    "name": "Balance courante (T3)",
+    "detail": "consensus −320 Md$ / précédent −246 Md$",
+    "stars": 2,
+    "in_session": false
+   },
+   {
+    "time": "16h00",
+    "name": "Michigan Consumer Sentiment (final)",
+    "detail": "consensus 55,7 / précédent 51,5",
+    "stars": 2,
+    "in_session": true
+   }
+  ],
+  "countdowns": [
+   {
+    "label": "Clôture anticipée Wall Street",
+    "date": "jeu. 24/12 19h00",
+    "days": 6,
+    "hot": true,
+    "note": "NYSE ferme à 13h00 ET ; liquidité réduite. Horaires futures CME à vérifier"
+   },
+   {
+    "label": "Bourse US fermée (Noël)",
+    "date": "ven. 25/12",
+    "days": 7,
+    "hot": true,
+    "note": "Horaires futures CME à vérifier"
+   },
+   {
+    "label": "Expiration contrats Z6 (ES/NQ/YM)",
+    "date": "ven. 18/12 15h30",
+    "days": 0,
+    "hot": true,
+    "note": "Triple sorcière ; arrêt des Z6 à 9h30 ET = 15h30 Paris ; roll vers H7 déjà passé (lun. 14/12)"
+   },
+   {
+    "label": "Anthropic rejoint le Nasdaq-100",
+    "date": "lun. 21/12",
+    "days": 3,
+    "note": "Annoncé par Reuters le 12/12 ; rééquilibrage de l'indice"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 21
+   },
+   {
+    "label": "CPI",
+    "date": "mer. 13/01 14h30",
+    "days": 26
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "up",
+    "level": "27 235",
+    "flux": "up"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "up",
+    "level": "7 181",
+    "flux": "up"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "48 968",
+    "flux": "up"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a fortement rebondi jeudi 17/12 (selon TradingView) : S&P 500 7 197 (+3,19 %), Nasdaq 100 27 406 (+4,39 %), Dow Jones 48 979 (+2,21 %) ; VIX 20,37 (−14 %). Rebond des semi-conducteurs, témoignages de Lutnick et de Nvidia attendus.",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47S1A0:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Résultats de Micron attendus le 17/12 : réaction du titre n/d. Les futures NQ reculent de 0,84 % cette nuit après la forte hausse de la veille.",
+     "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L5N47S0VP:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Taux en hausse en Europe : OAT 10 ans 4,53 % (+6 pb), Bund 3,18 % (+8 pb), écart OAT-Bund 134 pb ; US 10 ans stable à 4,98 %."
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Iran : l'Iran affirme avoir commencé à briser le blocus naval américain (16/12) ; une frappe houthie sur une centrale électrique du sud de l'Arabie saoudite provoque une panne limitée (17/12).",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+     "source": "Al Jazeera"
+    },
+    {
+     "text": "Ukraine : la Russie a confirmé (14/12) des trêves pour les fêtes, du 23/12 23h01 au 25/12, du 30/12 au 01/01 et du 05 au 07/01 (heure de Kyiv), après l'appel Trump-Poutine du 11/12. Les trêves précédentes ont souvent été violées.",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "source": "Kyiv Independent"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Budget 2027 : le Sénat a rejeté en nouvelle lecture le PLF puis le PLFSS (16/12) ; le PLFSS repart pour une dernière lecture à l'Assemblée. Fin de l'examen espérée les 18-19/12 via le 49.3 si aucune censure n'aboutit (Lecornu Premier ministre).",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement",
+     "source": "Public Sénat"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "Saint-Denis : 07/02/2027 (J−51) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds) ; sam. 06/02 heure US"
+      },
+      {
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : non programmé (dernier combat : défaite contre Alexa Grasso, décision unanime, 12/09/2026)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Géopolitique et politique FR : peu d'infos de moins de 24 h accessibles (articles du 14/12, titres du 16-17/12) ; à recouper.",
+  "Résultats Micron du 17/12 non vérifiés (n/d).",
+  "Science : aucune info fiable de moins de 48 h trouvée.",
+  "Horaires des futures CME les 24 et 25/12 non confirmés.",
+  "MMA : prochain combat de Duclos non vérifié sur UFC.com (page inaccessible) ; aucune nouveauté confirmée."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com"
+  },
+  {
+   "name": "Public Sénat",
+   "url": "https://www.publicsenat.fr"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com"
+  }
+ ]
+}
