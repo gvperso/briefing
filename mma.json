@@ -1,6 +1,6 @@
 {
   "_doc": "Suivi des combats MMA. Mis à jour par la tâche quotidienne uniquement sur information datée et sourcée. Ne jamais remplacer un combat programmé par « non programmé » sans article annonçant son annulation.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "fighters": [
     {
       "name": "Ciryl Gane",
@@ -44,8 +44,8 @@
         "date": "2026-09-12",
         "text": "Défaite contre Alexa Grasso (décision unanime), Noche UFC"
       },
-      "notes": "",
-      "source": "https://dicodusport.fr/blog/manon-fiorot-tombe-logiquement-face-a-alexa-grasso-a-lufc-noche/"
+      "notes": "Retour annoncé en février 2027 à l'UFC Cleveland (titre dicodusport.fr ; date et adversaire non confirmés).",
+      "source": "https://dicodusport.fr/blog/manon-fiorot-fera-son-retour-en-fevrier-2027-a-lufc-cleveland/"
     }
   ]
 }

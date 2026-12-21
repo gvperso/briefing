@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-21",
+ "date_label": "lun. 21/12/2026",
+ "generated_at": "généré à 6h25",
+ "quote": {
+  "text": "Rien ne peut servir à tout, mais tout peut très bien ne servir à rien.",
+  "author": "Pierre Dac",
+  "work": ""
+ },
+ "markets": [
+  {
+   "label": "OAT 10 ans",
+   "value": "4,52 %",
+   "change": "−1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Bund 10 ans",
+   "value": "3,18 %",
+   "change": "−1 pb",
+   "dir": "down"
+  },
+  {
+   "label": "Écart OAT-Bund",
+   "value": "134 pb",
+   "change": "",
+   "dir": "flat"
+  },
+  {
+   "label": "US 10 ans",
+   "value": "4,98 %",
+   "change": "−0,2 pb",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "17,40",
+   "change": "−14,58 %",
+   "dir": "down",
+   "note": "variation de la séance de vendredi"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0682",
+   "change": "+0,16 %",
+   "dir": "up"
+  }
+ ],
+ "futures": [
+  {
+   "symbol": "NQ",
+   "price": "28 221",
+   "change": "+0,36 %",
+   "dir": "up",
+   "range": "27 989–28 294"
+  },
+  {
+   "symbol": "ES",
+   "price": "7 376",
+   "change": "+0,05 %",
+   "dir": "up",
+   "range": "7 355–7 403"
+  },
+  {
+   "symbol": "YM",
+   "price": "49 902",
+   "change": "−0,20 %",
+   "dir": "down",
+   "range": "49 899–50 103"
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "GLE",
+   "name": "Société Générale",
+   "price": "67,37 €",
+   "change": "+2,34 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ORA",
+   "name": "Orange",
+   "price": "16,88 €",
+   "change": "+1,02 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Accord engageant signé avec Bouygues Telecom et Free-iliad pour racheter SFR (Altice France), sous réserve d'autorisation ; accord social avec les syndicats (annonce du 19/12, selon Reuters/AFP/GlobeNewswire).",
+     "url": "https://www.tradingview.com/news/globenewswire:35a44278bb858:0/"
+    }
+   ]
+  },
+  {
+   "ticker": "CS",
+   "name": "AXA",
+   "price": "47,01 €",
+   "change": "+1,34 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "price": "76,57 €",
+   "change": "+1,67 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ETL",
+   "name": "Eutelsat",
+   "price": "1,728 €",
+   "change": "+3,88 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SEL",
+   "name": "Amundi Select Div. 30",
+   "price": "22,775 €",
+   "change": "+1,43 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "SCR",
+   "name": "SCOR",
+   "price": "38,12 €",
+   "change": "+1,87 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ENGI",
+   "name": "Engie",
+   "price": "25,94 €",
+   "change": "+0,62 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "BNP",
+   "name": "BNP Paribas",
+   "price": "92,29 €",
+   "change": "+1,51 %",
+   "dir": "up",
+   "notes": []
+  },
+  {
+   "ticker": "ALHPI",
+   "name": "Hopium",
+   "price": "0,0027 €",
+   "change": "+12,50 %",
+   "dir": "up",
+   "notes": [
+    {
+     "text": "Cours à 0,0027 € (plus bas 0,0024 / plus haut 0,0042 sur la séance) ; symbole toujours coté."
+    }
+   ]
+  }
+ ],
+ "stocks_footnote": "Cours = clôture de vendredi 18/12. Dividendes/AG vérifiés le lundi : non vérifiés ce jour (voir avertissements).",
+ "trading": {
+  "events_title": "Aucune 3★ ni 2★ aujourd'hui",
+  "events": [],
+  "countdowns": [
+   {
+    "label": "Clôture anticipée Wall Street",
+    "date": "jeu. 24/12 19h00",
+    "days": 3,
+    "hot": true,
+    "note": "NYSE ferme à 13h00 ET ; liquidité réduite"
+   },
+   {
+    "label": "Bourse US fermée (Noël)",
+    "date": "ven. 25/12",
+    "days": 4,
+    "hot": true,
+    "note": "Horaires futures CME à vérifier"
+   },
+   {
+    "label": "Rollover ES/NQ/YM",
+    "date": "lun. 15/03",
+    "days": 84,
+    "note": "Expiration des H7 ven. 19/03 à 14h30 Paris"
+   },
+   {
+    "label": "NFP",
+    "date": "ven. 08/01 14h30",
+    "days": 18
+   },
+   {
+    "label": "CPI",
+    "date": "mer. 13/01 14h30",
+    "days": 23
+   },
+   {
+    "label": "FOMC",
+    "date": "hors fenêtre 31 j",
+    "days": null
+   }
+  ],
+  "orientation": [
+   {
+    "symbol": "NQ",
+    "supertrend": "up",
+    "level": "27 916",
+    "flux": "up"
+   },
+   {
+    "symbol": "ES",
+    "supertrend": "up",
+    "level": "7 328",
+    "flux": "up"
+   },
+   {
+    "symbol": "YM",
+    "supertrend": "up",
+    "level": "49 658",
+    "flux": "up"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "eco",
+   "icon": "📰",
+   "title": "Éco US/FR",
+   "items": [
+    {
+     "text": "Wall Street a fini la semaine en nette hausse vendredi 18/12 (selon TradingView) : S&P 500 7 301 (+1,46 %), Nasdaq 100 27 827 (+1,53 %), Dow Jones 49 580 (+1,23 %), VIX 17,40 (−14,6 %). Option Finance titre : « Wall Street garde son élan malgré la douche froide Micron ».",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-wall-street-garde-son-elan-malgre-la-douche-froide-micron.html",
+     "source": "Option Finance"
+    },
+    {
+     "text": "Anthropic rejoint le Nasdaq-100 aujourd'hui 21/12 (annonce du 12/12) : rééquilibrages possibles sur les futures NQ.",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47N01E:0/",
+     "source": "Reuters"
+    },
+    {
+     "text": "Taux : OAT 10 ans 4,52 % (−1 pb), Bund 3,18 % (−1 pb), écart 134 pb ; US 10 ans 4,98 %. Cette semaine : mer. 23/12 à 14h30, PCE core (cons. +0,2 % m/m), PIB T3 final (cons. 4,3 %), commandes de biens durables ; marchés US fermés le 25/12."
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "icon": "🌍",
+   "title": "Géopolitique",
+   "items": [
+    {
+     "text": "Ukraine : la Russie a confirmé (14/12) trois trêves de fêtes (heure de Kyiv) : du 23/12 23h01 au 25/12 23h01, du 30/12 23h01 au 01/01 23h01, du 05/01 au 07/01 ; les trêves précédentes ont souvent été violées.",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "source": "Kyiv Independent"
+    },
+    {
+     "text": "Ukraine : l'armée ukrainienne affirme avoir détruit la voie ferrée du pont de Crimée lors d'une attaque de nuit, avec une panne d'électricité en Crimée occupée (titre Kyiv Independent, date présumée 20/12, article non lu).",
+     "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
+     "source": "Kyiv Independent"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "icon": "🇫🇷",
+   "title": "Politique FR",
+   "items": [
+    {
+     "text": "Budgets 2027 définitivement adoptés vendredi 18/12 (État et Sécu) ; les quatre dernières motions de censure ont été rejetées, aucune n'a atteint 150 voix sur 288 requises. Lecornu annonce une promulgation avant fin d'année et saisira lui-même le Conseil constitutionnel sur la taxe rétroactive sur les indemnités de rupture.",
+     "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+     "source": "LCP"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "icon": "🥊",
+   "title": "MMA",
+   "items": [
+    {
+     "text": "Prochains combats :",
+     "sub": [
+      {
+       "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11/2026)"
+      },
+      {
+       "text": "BSD : 07/02/2027 (J−48) contre Quillan Salkilld — UFC Fight Night Sydney (main event), 07/02 heure de Sydney",
+       "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+      },
+      {
+       "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, UFC Arabie saoudite, 05/12/2026)"
+      },
+      {
+       "text": "Fiorot : retour annoncé en février 2027 à l'UFC Cleveland (titre dicodusport.fr ; date et adversaire n/d) — dernier combat : défaite contre Alexa Grasso, décision unanime, Noche UFC, 12/09/2026",
+       "url": "https://dicodusport.fr/blog/manon-fiorot-fera-son-retour-en-fevrier-2027-a-lufc-cleveland/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "icon": "🔬",
+   "title": "Science",
+   "items": []
+  }
+ ],
+ "warnings": [
+  "Iran/Moyen-Orient : aucune information datée de moins de 36 h trouvée (dernières infos du 16-17/12).",
+  "Science : aucun fait daté de moins de 48 h vérifié (Spaceflight Now et Numerama illisibles).",
+  "Dividendes/AG : recherches par titre non effectuées ce lundi.",
+  "Horaires des futures CME pour les 24 et 25/12 non vérifiés ; politique FR : actualité du 19-21/12 non vérifiée.",
+  "Fiorot : détails de l'article dicodusport (date, adversaire) illisibles ; mma.json non modifié sur le combat."
+ ],
+ "sources": [
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
+  },
+  {
+   "name": "Option Finance",
+   "url": "https://www.optionfinance.fr/"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/"
+  },
+  {
+   "name": "LCP",
+   "url": "https://lcp.fr/"
+  },
+  {
+   "name": "UFC.com",
+   "url": "https://www.ufc.com/"
+  },
+  "dicodusport.fr"
+ ]
+}
