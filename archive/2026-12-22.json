@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-22",
+  "date_label": "mar. 22/12/2026",
+  "generated_at": "généré à 6h20",
+  "quote": {
+    "text": "L'homme naît bon. Ça commence à se dégrader entre six et sept mois.",
+    "author": "Pierre Desproges",
+    "work": ""
+  },
+  "markets": [
+    {
+      "label": "OAT 10 ans",
+      "value": "4,57 %",
+      "change": "+5 pb",
+      "dir": "up"
+    },
+    {
+      "label": "Bund 10 ans",
+      "value": "3,20 %",
+      "change": "+3 pb",
+      "dir": "up"
+    },
+    {
+      "label": "Écart OAT-Bund",
+      "value": "136 pb",
+      "change": "",
+      "dir": "flat"
+    },
+    {
+      "label": "US 10 ans",
+      "value": "5,02 %",
+      "change": "0 pb",
+      "dir": "flat",
+      "note": "AFP lundi : 5,00 % contre 4,97 % vendredi"
+    },
+    {
+      "label": "VIX",
+      "value": "16,99",
+      "change": "−2,36 %",
+      "dir": "down"
+    },
+    {
+      "label": "EUR/USD",
+      "value": "1,0684",
+      "change": "−0,13 %",
+      "dir": "down"
+    }
+  ],
+  "futures": [
+    {
+      "symbol": "NQ",
+      "price": "28 071",
+      "change": "−0,38 %",
+      "dir": "down",
+      "range": "28 033–28 278"
+    },
+    {
+      "symbol": "ES",
+      "price": "7 411",
+      "change": "−0,05 %",
+      "dir": "down",
+      "range": "7 407–7 431"
+    },
+    {
+      "symbol": "YM",
+      "price": "50 274",
+      "change": "+0,13 %",
+      "dir": "up",
+      "range": "50 214–50 338"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "GLE",
+      "name": "Société Générale",
+      "price": "68,34 €",
+      "change": "+1,44 %",
+      "dir": "up",
+      "notes": []
+    },
+    {
+      "ticker": "ORA",
+      "name": "Orange",
+      "price": "16,81 €",
+      "change": "−0,44 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Recule après la signature de l'accord pour racheter SFR avec Bouygues Telecom et Free (21/12).",
+          "url": "https://www.tradingview.com/news/boursier_com:ded06cf50b858:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "CS",
+      "name": "AXA",
+      "price": "47,20 €",
+      "change": "+0,40 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Création d'un syndicat de réassurance au Lloyd's avec Oaktree comme investisseur en capital (21/12).",
+          "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_FWN47U0CW:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "price": "77,95 €",
+      "change": "+1,80 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Accord avec NextDecade pour développer 3 nouveaux trains de GNL (Rio Grande LNG) (21/12).",
+          "url": "https://www.tradingview.com/news/tag:reuters.com,2026:newsml_L8N47W081:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ETL",
+      "name": "Eutelsat",
+      "price": "1,741 €",
+      "change": "+0,75 %",
+      "dir": "up",
+      "notes": []
+    },
+    {
+      "ticker": "SEL",
+      "name": "ETF Amundi Select Div. 30",
+      "price": "23,00 €",
+      "change": "+0,99 %",
+      "dir": "up",
+      "notes": []
+    },
+    {
+      "ticker": "SCR",
+      "name": "SCOR",
+      "price": "38,30 €",
+      "change": "+0,47 %",
+      "dir": "up",
+      "notes": []
+    },
+    {
+      "ticker": "ENGI",
+      "name": "Engie",
+      "price": "25,93 €",
+      "change": "−0,04 %",
+      "dir": "down",
+      "notes": []
+    },
+    {
+      "ticker": "BNP",
+      "name": "BNP Paribas",
+      "price": "93,27 €",
+      "change": "+1,06 %",
+      "dir": "up",
+      "notes": [
+        {
+          "text": "Va vendre sa filiale portugaise de crédit à la consommation à CaixaBank (21/12).",
+          "url": "https://www.tradingview.com/news/afp:71fedf5e6a8d8:0/"
+        }
+      ]
+    },
+    {
+      "ticker": "ALHPI",
+      "name": "Hopium",
+      "price": "0,0025 €",
+      "change": "−7,41 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Titre toujours coté ; aucune actualité récente (dernier communiqué : plan de redressement modifié approuvé)."
+        }
+      ]
+    }
+  ],
+  "stocks_footnote": "Cours = clôture de lundi 21/12. Dividendes/AG vérifiés le lundi.",
+  "trading": {
+    "events_title": "Aucune 3★ aujourd'hui — 2★ :",
+    "events": [
+      {
+        "time": "16h00",
+        "name": "Confiance des consommateurs (Conference Board, déc.)",
+        "detail": "consensus 102 / précédent 103,3",
+        "stars": 2,
+        "in_session": true
+      }
+    ],
+    "countdowns": [
+      {
+        "label": "Clôture anticipée Wall Street",
+        "date": "jeu. 24/12 19h00",
+        "days": 2,
+        "hot": true,
+        "note": "NYSE ferme à 13h00 ET ; liquidité réduite. Horaires futures CME à vérifier"
+      },
+      {
+        "label": "Bourse US fermée (Noël)",
+        "date": "ven. 25/12",
+        "days": 3,
+        "hot": true,
+        "note": "Horaires futures CME à vérifier"
+      },
+      {
+        "label": "Rollover ES/NQ/YM",
+        "date": "lun. 15/03/2027",
+        "days": 83,
+        "note": "Expiration des H7 ven. 19/03 à 14h30 Paris (décalage horaire US/Europe)"
+      },
+      {
+        "label": "NFP",
+        "date": "ven. 08/01 14h30",
+        "days": 17
+      },
+      {
+        "label": "CPI",
+        "date": "mer. 13/01 14h30",
+        "days": 22
+      },
+      {
+        "label": "FOMC",
+        "date": "hors fenêtre 31 j",
+        "days": null
+      }
+    ],
+    "orientation": [
+      {
+        "symbol": "NQ",
+        "supertrend": "down",
+        "level": "28 348",
+        "flux": "flat"
+      },
+      {
+        "symbol": "ES",
+        "supertrend": "up",
+        "level": "7 373",
+        "flux": "up"
+      },
+      {
+        "symbol": "YM",
+        "supertrend": "up",
+        "level": "50 041",
+        "flux": "up"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "eco",
+      "icon": "📰",
+      "title": "Éco US/FR",
+      "items": [
+        {
+          "text": "Wall Street lundi : S&P 500 +0,66 % à 7 349, Nasdaq-100 +0,26 % à 27 898, Dow Jones +0,45 % à 49 805. Hyperscalers en hausse (Alphabet +3,2 %, Microsoft +2,8 %, Meta +2,6 % vers 17h50 Paris), semi-conducteurs en retrait (AMD −3,4 %).",
+          "url": "https://www.tradingview.com/news/afp:3147bb2a9c2a6:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Anthropic, pour son premier jour dans le Nasdaq-100, recule d'environ 9,7 % (séance de lundi) après avoir dépassé 2 000 Md$ de capitalisation vendredi, mouvement lié à l'entrée dans l'indice.",
+          "url": "https://www.tradingview.com/news/afp:3147bb2a9c2a6:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Europe lundi : Paris +0,82 %, Francfort +1,26 %, Londres +0,64 %, volumes faibles avant Noël. OAT 10 ans à 4,57 % (+5 pb), Bund à 3,20 %.",
+          "url": "https://www.tradingview.com/news/afp:61a6c02654487:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Agenda : inflation PCE de novembre mer. 23/12 à 14h30 (core m/m attendu 0,2 % contre 0,3 %), PIB T3 révisé attendu à 4,3 %.",
+          "source": "TradingView"
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "icon": "🌍",
+      "title": "Géopolitique",
+      "items": [
+        {
+          "text": "Pétrole quasi stable lundi (Brent 89,85 $, WTI 81,01 $) avec la poursuite des attaques au Moyen-Orient.",
+          "url": "https://www.tradingview.com/news/afp:08a11f02e83eb:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Le Sénat américain a adopté dimanche trois projets de loi renforçant le contrôle des exportations de puces ; la Chine a promis lundi une réponse « vigoureuse ».",
+          "url": "https://www.tradingview.com/news/afp:3147bb2a9c2a6:0/",
+          "source": "AFP"
+        },
+        {
+          "text": "Ukraine : le ministère russe de la Défense a annoncé (14/12) une trêve des frappes du 23/12 à 23h01 au 25/12 à 23h01 (heure de Kyiv) ; Trump avait évoqué d'autres dates, non réconciliées.",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+          "source": "Kyiv Independent"
+        }
+      ]
+    },
+    {
+      "id": "pol",
+      "icon": "🇫🇷",
+      "title": "Politique FR",
+      "items": [
+        {
+          "text": "Budget 2027 : l'État et la Sécu définitivement adoptés vendredi 18/12 au soir (49.3 utilisé 7 fois ; quatre dernières motions de censure rejetées, aucune au-dessus de 150 voix sur 288 requises). Lecornu saisit le Conseil constitutionnel (taxation rétroactive des indemnités de rupture > 48 060 €) ; promulgation visée avant le 31/12.",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+          "source": "LCP"
+        }
+      ]
+    },
+    {
+      "id": "mma",
+      "icon": "🥊",
+      "title": "MMA",
+      "items": [
+        {
+          "text": "Prochains combats :",
+          "sub": [
+            {
+              "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11/2026)"
+            },
+            {
+              "text": "Saint-Denis : 07/02/2027 (J−47) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds) ; samedi 06/02 heure US"
+            },
+            {
+              "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, UFC Arabie saoudite, 05/12/2026)"
+            },
+            {
+              "text": "Fiorot : 13/02/2027 (J−53) contre Wang Cong — UFC Cleveland, Rocket Arena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "icon": "🔬",
+      "title": "Science",
+      "items": []
+    }
+  ],
+  "warnings": [
+    "Science : aucune info fiable de moins de 48 h trouvée.",
+    "Géopolitique : peu de sources datées de moins de 24 h accessibles (Iran/Moyen-Orient réduit au résumé AFP ; trêve ukrainienne annoncée le 14/12).",
+    "Politique FR : aucune nouveauté de moins de 36 h ; le budget (18-19/12) reste d'actualité (Conseil constitutionnel, promulgation).",
+    "Horaires des futures CME les 24 et 25/12 non confirmés : à vérifier sur cmegroup.com."
+  ],
+  "sources": [
+    {
+      "name": "AFP (via TradingView)",
+      "url": "https://www.tradingview.com/news/afp:3147bb2a9c2a6:0/"
+    },
+    {
+      "name": "Reuters (via TradingView)"
+    },
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/"
+    },
+    {
+      "name": "LCP",
+      "url": "https://lcp.fr/"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/19/la-france-a-un-budget-pour-2027-le-pari-gagne-de-sebastien-lecornu"
+    },
+    {
+      "name": "UFC.com",
+      "url": "https://www.ufc.com/athlete/ciryl-gane"
+    },
+    {
+      "name": "Cageside Press",
+      "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
+    }
+  ]
+}

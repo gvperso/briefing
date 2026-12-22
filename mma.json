@@ -1,6 +1,6 @@
 {
   "_doc": "Suivi des combats MMA. Mis à jour par la tâche quotidienne uniquement sur information datée et sourcée. Ne jamais remplacer un combat programmé par « non programmé » sans article annonçant son annulation.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "fighters": [
     {
       "name": "Ciryl Gane",
@@ -9,7 +9,7 @@
         "date": "2026-11-14",
         "text": "Victoire contre Josh Hokit (décision unanime), UFC 334, Madison Square Garden — conserve le titre des lourds"
       },
-      "notes": "Revanche contre Hokit évoquée par son coach Fernand Lopez ; rien d'officiel.",
+      "notes": "Aucun combat programmé sur UFC.com (page vérifiée le 22/12/2026) ; revanche contre Hokit évoquée par son coach, rien d'officiel.",
       "source": "https://mmasucka.com/news/ciryl-ganes-coach-reveals-ufc-wants-josh-hokit-rematch-despite-tom-aspinall-promise/"
     },
     {
@@ -39,13 +39,18 @@
     },
     {
       "name": "Manon Fiorot",
-      "next": null,
+      "next": {
+        "date": "2027-02-13",
+        "opponent": "Wang Cong",
+        "event": "UFC Cleveland, Rocket Arena (Cleveland, Ohio)",
+        "note": "annoncé le 15/12/2026"
+      },
       "last": {
         "date": "2026-09-12",
         "text": "Défaite contre Alexa Grasso (décision unanime), Noche UFC"
       },
-      "notes": "Retour annoncé en février 2027 à l'UFC Cleveland (titre dicodusport.fr ; date et adversaire non confirmés).",
-      "source": "https://dicodusport.fr/blog/manon-fiorot-fera-son-retour-en-fevrier-2027-a-lufc-cleveland/"
+      "notes": "Retour annoncé contre Wang Cong (13-3 vs 10-2) à UFC Cleveland le 13/02/2027 (Cageside Press 15/12/2026 ; confirmé par plusieurs médias).",
+      "source": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
     }
   ]
 }
