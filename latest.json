@@ -1,234 +1,201 @@
 {
-  "date": "2026-12-23",
-  "date_label": "mer. 23/12/2026",
+  "date": "2026-12-24",
+  "date_label": "jeu. 24/12/2026",
   "generated_at": "généré à 6h20",
   "quote": {
-    "text": "Si je buvais moins, je serais un autre homme. Et j'y tiens !",
-    "author": "Michel Audiard",
-    "work": "Un singe en hiver (1962)"
+    "text": "Sire ! On en a gros !",
+    "author": "Perceval",
+    "work": "Kaamelott (Alexandre Astier)"
   },
   "markets": [
     {
       "label": "OAT 10 ans",
-      "value": "4,66 %",
-      "change": "+9 pb",
+      "value": "4,69 %",
+      "change": "+3 pb",
       "dir": "up"
     },
     {
       "label": "Bund 10 ans",
-      "value": "3,24 %",
-      "change": "+4 pb",
+      "value": "3,25 %",
+      "change": "+1 pb",
       "dir": "up"
     },
     {
       "label": "Écart OAT-Bund",
-      "value": "142 pb",
+      "value": "144 pb",
       "change": "",
       "dir": "flat"
     },
     {
       "label": "US 10 ans",
-      "value": "5,03 %",
-      "change": "+1 pb",
-      "dir": "up"
+      "value": "5,02 %",
+      "change": "−0,3 pb",
+      "dir": "down"
     },
     {
       "label": "VIX",
-      "value": "17,34",
-      "change": "+2,06 %",
-      "dir": "up"
+      "value": "15,68",
+      "change": "−9,57 %",
+      "dir": "down"
     },
     {
       "label": "EUR/USD",
       "value": "1,0683",
-      "change": "−0,16 %",
-      "dir": "down"
+      "change": "+0,06 %",
+      "dir": "up"
     }
   ],
   "futures": [
     {
       "symbol": "NQ",
-      "price": "27 719",
-      "change": "−0,34 %",
-      "dir": "down",
-      "range": "27 585–27 936"
+      "price": "28 141",
+      "change": "−0,01 %",
+      "dir": "flat",
+      "range": "28 058–28 257"
     },
     {
       "symbol": "ES",
-      "price": "7 372",
-      "change": "−0,15 %",
-      "dir": "down",
-      "range": "7 354–7 399"
+      "price": "7 453",
+      "change": "+0,16 %",
+      "dir": "up",
+      "range": "7 440–7 465"
     },
     {
       "symbol": "YM",
-      "price": "50 177",
-      "change": "+0,01 %",
+      "price": "50 634",
+      "change": "+0,30 %",
       "dir": "up",
-      "range": "50 117–50 243"
+      "range": "50 533–50 654"
     }
   ],
   "stocks": [
     {
       "ticker": "GLE",
       "name": "Société Générale",
-      "price": "68,94 €",
-      "change": "+0,88 %",
+      "price": "69,79 €",
+      "change": "+1,23 %",
       "dir": "up",
-      "notes": [
-        {
-          "text": "A réalisé 34 % de son programme de rachat d'actions exceptionnel (22/12).",
-          "url": "https://www.tradingview.com/news/boursier_com:467e29180b858:0/"
-        }
-      ]
+      "notes": []
     },
     {
       "ticker": "ORA",
       "name": "Orange",
-      "price": "17,04 €",
-      "change": "+1,37 %",
+      "price": "17,245 €",
+      "change": "+1,23 %",
       "dir": "up",
-      "notes": [
-        {
-          "text": "Accord signé avec Bouygues et Free pour racheter SFR (titre Boursier.com du 21/12).",
-          "url": "https://www.tradingview.com/news/boursier_com:ded06cf50b858:0/"
-        }
-      ]
+      "notes": []
     },
     {
       "ticker": "CS",
       "name": "AXA",
-      "price": "48,04 €",
-      "change": "+1,78 %",
+      "price": "48,50 €",
+      "change": "+0,96 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "TTE",
       "name": "TotalEnergies",
-      "price": "78,83 €",
-      "change": "+1,13 %",
+      "price": "79,03 €",
+      "change": "+0,25 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "ETL",
       "name": "Eutelsat",
-      "price": "1,77 €",
-      "change": "+1,84 %",
+      "price": "1,8005 €",
+      "change": "+1,55 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "SEL",
-      "name": "Amundi ETF Select Div. 30",
-      "price": "23,25 €",
-      "change": "+1,09 %",
+      "name": "ETF Amundi Select Div. 30",
+      "price": "23,475 €",
+      "change": "+0,97 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "SCR",
       "name": "SCOR",
-      "price": "38,84 €",
-      "change": "+1,41 %",
+      "price": "39,18 €",
+      "change": "+0,88 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "ENGI",
       "name": "Engie",
-      "price": "26,23 €",
-      "change": "+1,16 %",
+      "price": "26,54 €",
+      "change": "+1,18 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "BNP",
       "name": "BNP Paribas",
-      "price": "93,99 €",
-      "change": "+0,77 %",
+      "price": "95,30 €",
+      "change": "+1,39 %",
       "dir": "up",
       "notes": []
     },
     {
       "ticker": "ALHPI",
       "name": "Hopium",
-      "price": "0,0025 €",
-      "change": "0,00 %",
-      "dir": "flat",
-      "notes": []
+      "price": "0,0023 €",
+      "change": "−8,00 %",
+      "dir": "down",
+      "notes": [
+        {
+          "text": "Cotation toujours active (penny stock, cours à 0,0023 €)."
+        }
+      ]
     }
   ],
-  "stocks_footnote": "Dividendes/AG vérifiés le lundi. Cours = clôture de Paris du 22/12.",
+  "stocks_footnote": "Dividendes/AG vérifiés le lundi. Cours = clôture de Paris du 23/12. Aucune actualité de moins de 36 h sur ces titres.",
   "trading": {
+    "events_title": "Aucune 3★ aujourd'hui — 2★ :",
     "events": [
       {
-        "time": "14h30",
-        "name": "PIB T3 (final) QoQ",
-        "detail": "consensus 4,3 % / précédent 2,2 %",
-        "stars": 3,
-        "in_session": false
-      },
-      {
-        "time": "14h30",
-        "name": "Core PCE MoM (nov.)",
-        "detail": "consensus 0,2 % / précédent 0,3 %",
-        "stars": 3,
-        "in_session": false
-      },
-      {
-        "time": "14h30",
-        "name": "Dépenses des ménages MoM",
-        "detail": "consensus 0,3 % / précédent 0,3 %",
-        "stars": 3,
-        "in_session": false
-      },
-      {
-        "time": "14h30",
-        "name": "Revenus des ménages MoM",
-        "detail": "consensus 0,3 % / précédent 0,7 %",
-        "stars": 3,
-        "in_session": false
-      },
-      {
-        "time": "14h30",
-        "name": "Commandes de biens durables MoM",
-        "detail": "consensus −0,6 % / précédent 0,2 %",
-        "stars": 3,
-        "in_session": false
+        "time": "16h00",
+        "name": "Adjudication Bons du Trésor 4 semaines",
+        "detail": "consensus n/d / précédent n/d",
+        "stars": 2,
+        "in_session": true
       }
     ],
     "countdowns": [
       {
         "label": "Clôture anticipée Wall Street",
         "date": "jeu. 24/12 19h00",
-        "days": 1,
+        "days": 0,
         "hot": true,
         "note": "NYSE ferme à 13h00 ET ; liquidité réduite"
       },
       {
         "label": "Bourse US fermée (Noël)",
         "date": "ven. 25/12",
-        "days": 2,
+        "days": 1,
         "hot": true,
         "note": "Horaires futures CME à vérifier"
       },
       {
         "label": "Rollover ES/NQ/YM",
         "date": "lun. 15/03",
-        "days": 82,
+        "days": 81,
         "note": "Expiration des H7 ven. 19/03 à 14h30 Paris"
       },
       {
         "label": "NFP",
         "date": "ven. 08/01 14h30",
-        "days": 16
+        "days": 15
       },
       {
         "label": "CPI",
         "date": "mer. 13/01 14h30",
-        "days": 21
+        "days": 20
       },
       {
         "label": "FOMC",
@@ -239,21 +206,21 @@
     "orientation": [
       {
         "symbol": "NQ",
-        "supertrend": "down",
-        "level": "27 957",
-        "flux": "down"
+        "supertrend": "up",
+        "level": "27 918",
+        "flux": "up"
       },
       {
         "symbol": "ES",
-        "supertrend": "down",
-        "level": "7 408",
-        "flux": "flat"
+        "supertrend": "up",
+        "level": "7 414",
+        "flux": "up"
       },
       {
         "symbol": "YM",
-        "supertrend": "down",
-        "level": "50 388",
-        "flux": "flat"
+        "supertrend": "up",
+        "level": "50 421",
+        "flux": "up"
       }
     ]
   },
@@ -264,16 +231,15 @@
       "title": "Éco US/FR",
       "items": [
         {
-          "text": "Wall Street a fini en baisse le 22/12 : S&P 500 −0,42 % (7 318), Nasdaq-100 −1,33 % (27 528), Dow Jones −0,04 % (49 786). Le secteur techno recule après de nouvelles restrictions américaines sur les puces ; les Bourses européennes progressaient.",
-          "url": "https://www.tradingview.com/news/afp:076d5324b44c6:0/",
-          "source": "AFP"
-        },
-        {
-          "text": "Aujourd'hui 14h30 (avant ta séance) : PIB T3 final, Core PCE, revenus/dépenses, biens durables. Futures NQ −0,34 % cette nuit.",
+          "text": "Wall Street a clôturé en hausse le 23/12 : S&P 500 +0,82 % (7 378), Nasdaq-100 +1,22 % (27 865), Dow Jones +0,65 % (50 111).",
           "source": "TradingView"
         },
         {
-          "text": "Taux : OAT 10 ans +9 pb à 4,66 %, Bund +4 pb à 3,24 %, écart OAT-Bund 142 pb ; US 10 ans 5,03 %.",
+          "text": "Aujourd'hui, séance écourtée à Wall Street (clôture 13h00 ET = 19h00 Paris) et fermeture demain pour Noël ; calendrier US quasi vide (seule adjudication de bons du Trésor à 16h00).",
+          "source": "NYSE"
+        },
+        {
+          "text": "Taux : OAT 10 ans 4,69 % (+3 pb), Bund 3,25 % (+1 pb), écart OAT-Bund 144 pb ; US 10 ans 5,02 % ; VIX 15,68.",
           "source": "TradingView"
         }
       ]
@@ -284,8 +250,8 @@
       "title": "Géopolitique",
       "items": [
         {
-          "text": "Ukraine : la Défense russe a annoncé le 14/12 une trêve des fêtes, première fenêtre du 23/12 à 23h01 (heure de Kyiv) au 25/12 à 23h01 ; la version de Trump diffère (24-25/12), les dates ne concordent pas.",
-          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+          "text": "Ukraine : la trêve de Noël annoncée par Moscou a débuté le 23/12 à 23h01 (heure de Kyiv) pour 48 h, après une attaque russe massive : au moins 15 morts et 66 blessés dans le pays, dont 7 morts à Kyiv, selon les autorités ukrainiennes (≈30 missiles balistiques, 140+ drones).",
+          "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
           "source": "Kyiv Independent"
         }
       ]
@@ -308,13 +274,15 @@
               "text": "Gane : non programmé (dernier combat : victoire contre Josh Hokit, décision unanime, UFC 334, 14/11/2026)"
             },
             {
-              "text": "BSD : 07/02/2027 (J−46) contre Quillan Salkilld — UFC Fight Night Sydney (main event), heure locale de Sydney"
+              "text": "Saint-Denis : 07/02/2027 (J−45) contre Quillan Salkilld — UFC Fight Night Sydney (main event, 5 rounds)",
+              "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
             },
             {
-              "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, 05/12/2026)"
+              "text": "Duclos : non programmé (dernier combat : victoire contre Modestino Rodrigues, décision unanime, UFC Riyad, 05/12/2026)"
             },
             {
-              "text": "Fiorot : 13/02/2027 (J−52) contre Wang Cong — UFC Cleveland"
+              "text": "Fiorot : 13/02/2027 (J−51) contre Wang Cong — UFC Cleveland",
+              "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
             }
           ]
         }
@@ -324,32 +292,44 @@
       "id": "sci",
       "icon": "🔬",
       "title": "Science",
-      "items": []
+      "items": [
+        {
+          "text": "IA : Sam Altman propose la création d'une agence fédérale américaine de supervision de la « superintelligence », avec un plan en cinq points (24/12).",
+          "url": "https://interestingengineering.com/ai-robotics/openai-ai-regulation-federal-agency",
+          "source": "Interesting Engineering"
+        },
+        {
+          "text": "Robotique : Figure AI réunit 400 robots humanoïdes dans « The Loop » pour apprendre des tâches domestiques en conditions réelles (23/12).",
+          "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
+          "source": "Interesting Engineering"
+        }
+      ]
     }
   ],
   "warnings": [
-    "Horaires des futures CME pour Noël (24-25/12) non trouvés.",
-    "Géopolitique (Iran/Moyen-Orient), politique FR, science : aucune info datée de moins de 36 h vérifiée.",
-    "MMA : aucune nouveauté confirmée, mma.json inchangé."
+    "Horaires des futures CME pour le 24-25/12 non trouvés (source illisible).",
+    "Iran/Moyen-Orient et politique FR : aucune info datée de moins de 36 h vérifiée.",
+    "Actualités éco : chiffres PIB/Core PCE du 23/12 non récupérés."
   ],
   "sources": [
     {
-      "name": "TradingView",
-      "url": "https://www.tradingview.com"
+      "name": "TradingView"
     },
-    "AFP",
-    "Reuters",
     {
       "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
     },
     {
-      "name": "Cageside Press",
-      "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics"
     },
     {
       "name": "UFC.com",
-      "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
+      "url": "https://www.ufc.com"
+    },
+    {
+      "name": "Cageside Press",
+      "url": "https://cagesidepress.com"
     }
   ]
 }
